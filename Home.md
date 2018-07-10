@@ -5,5 +5,5 @@ Further pages will be uploaded as the course unfolds.
 ## Course Syllabus
 | Week | Content |
 |:------:|---------|
-|1|**[Web and HTML]**   - Understanding the structure of Web<br>- Aspects of HTML and CSS   - HTML tags and tree-structure format of HTML   - Some basic tags in HTML|
+|1|**[Web and HTML]**<br>- Understanding the structure of Web<br>- Aspects of HTML and CSS   <br>- HTML tags and tree-structure format of HTML   <br>- Some basic tags in HTML|
 
