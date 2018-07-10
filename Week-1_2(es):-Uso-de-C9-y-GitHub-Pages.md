@@ -30,7 +30,7 @@ Podemos poner nuestros nombres en el elemento de <code>&lt;title&gt;</code> en v
 </ol>
 <p>  <img src='img/github-account.png' alt='creating a repository' referrerPolicy='no-referrer' /></p>
 <ol start='4' >
-<li><p>Entramos a <a href='https://c9.io'>C9</a> y hacemos clic en el ícono de GitHub</p>
+<li><p>Entramos a <a href='https://c9.io/login'>C9</a> y hacemos clic en el ícono de GitHub</p>
 </li>
 <li><p>Hacemos la autorización</p>
 </li>
