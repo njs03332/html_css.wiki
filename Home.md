@@ -10,7 +10,7 @@ Further pages will be uploaded as the course unfolds.
   </tr>
   <tr>
     <td>1</td>
-    <td>**[Web and HTML]**<br>
+    <td><strong>[Web and HTML]</strong><br>
 - Understanding the structure of Web <br>
 - Aspects of HTML and CSS <br>
 - HTML tags and tree-structure format of HTML <br>
@@ -18,32 +18,30 @@ Further pages will be uploaded as the course unfolds.
   </tr>
   <tr>
     <td>2</td>
-    <td>Jackson</td>
-  </tr>
-</table>
-| Week | Content |
-|:------:|---------|
-|1|**[Web and HTML]**<br>- Understanding the structure of Web <br>
-- Aspects of HTML and CSS <br>
-- HTML tags and tree-structure format of HTML <br>
-- Some basic tags in HTML |
-|2|**[Advanced HTML Syntax]**<br>
+    <td><strong>[Advanced HTML Syntax]</strong><br>
 - Using form, layout tags<br>
 - Using img, audio, video tags<br>
-- Practice: Implementing a simple blog interface using pure HTML|
-|3|**[Basic CSS Syntax]**<br>
+- Practice: Implementing a simple blog interface using pure HTML</td>
+  </tr>
+  <td>3</td>
+    <td><strong>[Basic CSS Syntax]</strong><br>
 - Learn about CSS selectors <br>
 - Overriding structure of tag, class, and ID selector <br>
 - Using various types of selectors <br>
 - Understanding and using the box model <br>
-- Using developer tools to debug CSS|
-|4|**[Advanced CSS Syntax]** <br>
+- Using developer tools to debug CSS</td>
+  </tr>
+  <td>4</td>
+    <td><strong>[Advanced CSS Syntax]</strong> <br>
 - Display and positioning <br>
 - Styling font, color, images <br>
 - Understanding and using CSS grid <br>
-- Practice: Adding and implementing CSS stylesheet to blog page <br>|
-|5|**[Material Design – Google’s design framework]** <br>
+- Practice: Adding and implementing CSS stylesheet to blog page <br></td>
+  </tr>
+  <td>5</td>
+    <td><strong>[Material Design – Google’s design framework]</strong> <br>
 - Understanding design philosophy of material design <br>
 - Using MDL elements to implement page components <br>
-- Practice: Implementing a web page using HTML, CSS and MDL|
-
+- Practice: Implementing a web page using HTML, CSS and MDL</td>
+  </tr>
+</table>
