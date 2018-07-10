@@ -27,7 +27,7 @@ Now we are ready.
 3. Create a New User Pages Repository  
   _The Repository name should be **\<username\>.github.io**_    
   ![creating a repository](img/github-account.png)
-4. Go to [C9](https://c9.io) and click the GitHub icon
+4. Go to [C9](https://c9.io/login) and click the GitHub icon
 5. Authorization
 6. Enter your GitHub account email and password and sign in
 7. Go to 'Repositories' and clone your repo    
