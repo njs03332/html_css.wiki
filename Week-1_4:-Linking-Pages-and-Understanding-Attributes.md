@@ -42,6 +42,7 @@ We indicate the **destination address** of the link as the value of the attribut
 * Attributes provide **additional information** about an element
 * Attributes are always specified in the **start tag**
 * Attributes usually come in name/value pairs like: **name="value"**  
+  
 There are many different kind of attributes and different kinds of tags require different attributes.  
 
 ## Creating a link to a new page
@@ -87,9 +88,25 @@ Run preview on your browser and link through your pages!
 ## More attributes of the `<a>` tag
 > The `<a>` tag can have other attributes. Let's check some of them!
 ### The `title` attribute
-
+Try modifying a part of your `index.html` code as below.
+```html
+...
+<p>
+  <a href="details.html" title="Yuri's Detail Page">Learn more about me.</a>
+</p>
+...
+```
+Run preview and try moving your mouse over the text `_Learn more about me._`
+![title_tooltip](img/title_tooltip.png)  
+As seen above, the value of a `title` attribute is shown as a tooltip text when the mouse moves over the element in the browser.  
+  
 ### Using the `id` attribute
+Add the code below to your `index.html` file.
+```html
+...
 
+...
+```
 ### The `target` attribute
 
 ## 
