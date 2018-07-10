@@ -3,7 +3,7 @@ Course documents are organized in the right "Pages" section.
 Further pages will be uploaded as the course unfolds.
 
 ## Course Syllabus
-<table>
+<table style="width: 100%">
   <tr>
     <th>Week</th>
     <th>Content</th> 
@@ -23,6 +23,7 @@ Further pages will be uploaded as the course unfolds.
 - Using img, audio, video tags<br>
 - Practice: Implementing a simple blog interface using pure HTML</td>
   </tr>
+  <tr>
   <td>3</td>
     <td><strong>[Basic CSS Syntax]</strong><br>
 - Learn about CSS selectors <br>
@@ -31,6 +32,7 @@ Further pages will be uploaded as the course unfolds.
 - Understanding and using the box model <br>
 - Using developer tools to debug CSS</td>
   </tr>
+  <tr>
   <td>4</td>
     <td><strong>[Advanced CSS Syntax]</strong> <br>
 - Display and positioning <br>
@@ -38,6 +40,7 @@ Further pages will be uploaded as the course unfolds.
 - Understanding and using CSS grid <br>
 - Practice: Adding and implementing CSS stylesheet to blog page <br></td>
   </tr>
+  <tr>
   <td>5</td>
     <td><strong>[Material Design – Google’s design framework]</strong> <br>
 - Understanding design philosophy of material design <br>
