@@ -96,7 +96,7 @@ Try modifying a part of your `index.html` code as below.
 </p>
 ...
 ```
-Run preview and try moving your mouse over the text `_Learn more about me._`
+Run preview and try moving your mouse over the text '_Learn more about me._'
 ![title_tooltip](img/title_tooltip.png)  
 As seen above, the value of a `title` attribute is shown as a tooltip text when the mouse moves over the element in the browser.  
   
@@ -108,5 +108,8 @@ Add the code below to your `index.html` file.
 ...
 ```
 ### The `target` attribute
+What if you wanted to open a **new tab** to link to a new page?  
+If you set the target attribute as "_blank" in your `<a>` tag, the browser will always open up a new tab with the linked page.  
+Try adding a `target` attribute anywhere in your code to make the browser behave in this way!
 
-## 
+## Absolute routes vs. Relative routes
