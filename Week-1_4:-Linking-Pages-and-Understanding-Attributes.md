@@ -100,13 +100,84 @@ Run preview and try moving your mouse over the text '_Learn more about me._'
 ![title_tooltip](img/title_tooltip.png)  
 As seen above, the value of a `title` attribute is shown as a tooltip text when the mouse moves over the element in the browser.  
   
-### Using the `id` attribute
-Add the code below to your `index.html` file.
+### The `id` attribute
+By using the `id` attribute, lead the user to a specific point in a page.  
+To test this, change your `details.html` content as below. (Copy and paste by using Ctrl + v, Ctrl + z)
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Details</title>
+  </head>
+  <body>
+    <h1>Details about me</h1>
+    <ol>
+      <li>I live in Seoul.</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>I love dogs.</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>I have two sisters.</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail4</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li id="detail5">detail5</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail6</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail7</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail8</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail9</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+      <li>detail10</li>
+        <p>Hey do you ? I do to !</p>
+        <p>Me Too</p>
+        <p>Me three</p>
+        <p>Me four</p>
+    </ol>
+  </body>
+</html>
+```
+Notice that the 5th `<li>` element has the attribute `id` set as `detail5`.
+Then modify a part of your `index.html` file like below.
 ```html
 ...
-
+<p>
+  <a href="details.html" title="Yuri's Detail Page">Learn more about me.</a>
+  I am especially proud of my <a href="details.html#detail5">5th detail.</a>
+</p>
 ...
 ```
+By putting id value of a specific element after `#` in the end of the link address, you can let the user move to a specific location in a page.
 ### The `target` attribute
 What if you wanted to open a **new tab** to link to a new page?  
 If you set the target attribute as "_blank" in your `<a>` tag, the browser will always open up a new tab with the linked page.  
