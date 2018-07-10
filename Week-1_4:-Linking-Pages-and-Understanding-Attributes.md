@@ -1,5 +1,5 @@
 # Linking Pages and Understanding Attributes
-> Now let's try making links between pages to fully exploit HTML(**HyperText** Markup Language)!  
+> Now let's try making links between pages to fully exploit HTML (**HyperText** Markup Language)!  
 ## Creating a link to an existing page
 Your `index.html` file will look like this now.  
 ```html
@@ -41,14 +41,14 @@ We indicate the **destination address** of the link as the value of the attribut
 * All HTML elements can have attributes
 * Attributes provide **additional information** about an element
 * Attributes are always specified in the **start tag**
-* Attributes usually come in name/value pairs like: **name="value"**
+* Attributes usually come in name/value pairs like: **name="value"**  
 There are many different kind of attributes and different kinds of tags require different attributes.  
 
 ## Creating a link to a new page
 ### Creating a new page
 First, let's create a new page.  
 Add a new file named `details.html` in your workspace.  
-Type in the following code and save the file.(Feel free to modify the content of the code!)  
+Type in the following code and save the file. (Feel free to modify the content of the code!)  
 ```html
 <!DOCTYPE html>
 <html>
