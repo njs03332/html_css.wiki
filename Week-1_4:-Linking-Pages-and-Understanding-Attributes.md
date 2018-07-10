@@ -15,8 +15,8 @@ Your `index.html` file will look like this now.
   </body>
 </html>
 ```
-Let's try adding the sentence 'Check out my GitHub repo!' and make the word 'GitHub repo' contain a link to your GitHub repository(named \<username\>.github.io).  
-This means that if you click the word GitHub, you will be led to a new page, which is the main page of your GitHub repository.  
+Let's try adding the sentence '_Check out my GitHub repo!_' and make the word '_GitHub repo_' contain a link to your GitHub repository (named \<username\>.github.io).  
+This means that if you click the word _GitHub_, you will be led to the main page of your GitHub repository.  
   
 To do this, we use the `<a>` tag.  
 Try modifying your code like below. (Fill in your GitHub account username in \<username\>.)
