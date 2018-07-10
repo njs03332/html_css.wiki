@@ -132,7 +132,7 @@ El navegador ya sabe que el archivo es de HTML.<br/></p>
 <li><p>El elemento de  <code>&lt;head&gt;</code> tiene información sobre la página web.</p>
 <ul>
 <li>El <code>&lt;meta&gt;</code> tag  con el atributo <code>charset</code> definido como <code>&quot;utf-8&quot;</code> informa al navegador que queremos acceso a utf-8 character sets en la página.<br/>
-_ <code>&lt;meta&gt;</code> es también empty element, como <code>&lt;br&gt;</code>!_<br/>
+<i> <code>&lt;meta&gt;</code> es también empty element, como <code>&lt;br&gt;</code>!</i><br/>
 (Vamos a aprender qúe son atributos pronto. No te preocupes si no los sabes ahora.)<br/></li>
 <li>El <code>&lt;title&gt;</code> tag contiene el título de la página, que se ve en la parte arriba en el tab del navegador.<br/></li>
 
