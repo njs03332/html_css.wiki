@@ -167,7 +167,7 @@ To test this, change your `details.html` content as below. (Copy and paste by us
   </body>
 </html>
 ```
-Notice that the 5th `<li>` element has the attribute `id` set as `detail5`.
+Notice that the 5th `<li>` element has the attribute `id` set as `detail5`.  
 Then modify a part of your `index.html` file like below.
 ```html
 ...
@@ -182,5 +182,3 @@ By putting id value of a specific element after `#` in the end of the link addre
 What if you wanted to open a **new tab** to link to a new page?  
 If you set the target attribute as "_blank" in your `<a>` tag, the browser will always open up a new tab with the linked page.  
 Try adding a `target` attribute anywhere in your code to make the browser behave in this way!
-
-## Absolute routes vs. Relative routes
