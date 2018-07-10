@@ -61,7 +61,7 @@ Podemos poner nuestros nombres en el elemento de <code>&lt;title&gt;</code> en v
 </li>
 
 </ol>
-<blockquote><p>Para reflejar los cambios en C9 en el depositorio de GitHub, tenemos que realizar los siguientes pasos(13~16) cada vez.</p>
+<blockquote><p>Para reflejar los cambios en C9 en el depositorio de GitHub, tenemos que realizar los siguientes pasos(13~16) cada vez.</p></blockquote>
 <ol start='13' >
 <li>Escribimos <code>git status</code> en el bash para chequear untracked files<br/>
 <em>No te preocupes si no entiendes las ideas relacionadas con git! Por ahora, solo seguimos las instrucciónes para host las páginas que hicimos.</em></li>
@@ -73,7 +73,6 @@ Podemos poner nuestros nombres en el elemento de <code>&lt;title&gt;</code> en v
 <em>Alternativamente, podemos escribir <code>git add .</code> para añadir todos los archivos que hayan cambiandos!(en este caso, solo el archivo de <code>index.html</code> )</em></li>
 
 </ol>
-</blockquote>
 <ol start='15' >
 <li>Escribimos <code>git commit -m &quot;initial commit&quot;</code> para commit los cambios</li>
 <li>Escribimos <code>git push origin master</code> para push los commit a GitHub<br/></li>
