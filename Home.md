@@ -3,6 +3,24 @@ Course documents are organized in the right "Pages" section.
 Further pages will be uploaded as the course unfolds.
 
 ## Course Syllabus
+<table>
+  <tr>
+    <th>Week</th>
+    <th>Content</th> 
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>**[Web and HTML]**<br>
+- Understanding the structure of Web <br>
+- Aspects of HTML and CSS <br>
+- HTML tags and tree-structure format of HTML <br>
+- Some basic tags in HTML</td> 
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Jackson</td>
+  </tr>
+</table>
 | Week | Content |
 |:------:|---------|
 |1|**[Web and HTML]**<br>- Understanding the structure of Web <br>
