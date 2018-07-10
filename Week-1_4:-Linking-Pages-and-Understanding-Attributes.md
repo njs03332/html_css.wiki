@@ -30,7 +30,7 @@ Try modifying your code like below. (Fill in your GitHub account username in \<u
 ...
 ```
 Run Preview and preview on your browser to check the result.  
-![c9-preview browser](c9-preview_a_browser.png)
+![c9-preview browser](img/c9-preview_a_browser.png)
   
 ## Introduction to `<a>` tags and attributes
 As seen above, the `<a>` tag makes the content into _HyperText_.  
