@@ -10,7 +10,7 @@ It provides useful features like syntax highlighting, indentation, and a lot mor
 2. I will introduce how to host your web page using GitHub Pages later throughout this course.  
   
 # Adding Images to a Web Page
-> Let's start adding images, audio, and video files to our page!  
+> Let's start adding images our page!  
   
 Before starting, let's make a folder named `date-your name` in your computer (or your USB if you have one).  
 Open VS code and create a new file named `index.html` and save it in that folder.  
