@@ -59,19 +59,57 @@ Alternatively, you can indicate the width and height of your image using %.
 ```
 This way the image will change its size as you resize the browser.
 ### Attributes of `<img>` tag
-alt src width height
+You would have noticed that the `<img>` element is an empty element.  
+We write the source of the image as the `src` attribute, and we can use `width` and `height` attributes to resize the image.  
+  
+Another attribute is the `alt` attribute.
+Modify your code like below.
+```html
+<img src="seoul.jpg" width="80%" alt="Seoul City">
+```
+The `alt` attribute is used to add text description to the image.  
+This is read by screen reading software, and also it is shown when there is a problem on the page and the image is not able to be shown.  
+
+I recommend you to always use this attribute because it makes web pages far more accessible.  
 
 ### Inline element vs. Block element
-
-### 
+Another thing you can notice is that the text _Seoul is a truly fascinating and interesting city._ does not come below the image, but starts right beside the right side of the image.  
+This is because the `<img>` element is an _inline element_.
+![block vs inline](img/block_inline.png)  
+Headings, `<p>`, `<ul>`, `<ol>` elements are _block elements_,  
+while `<a>`, `<img>`, `<strong>`, `<em>` are _inline elements_.  
+This is why we need to use `<br>` to break line when using inline elements, while block elements themselves contain a line break after the element.  
+  
+By using the `<p>` tag, we can fix our page so that the text always goes below the image.
+```html
+<p>Seoul is a truly fascinating and interesting city.</p>
+```
+  
+### Using Relative Paths
+As your web site gets complex, you might want to organize your images.  
+A common practice is to keep your images in a separate folder.  
+Let's make a folder named `img` in your `date-your name` folder and move `seoul.jpg` to that folder. (Ctrl + X, Ctrl + V cuts and pastes the file.)  
+You will notice that the image does not show on the browser now.  
+  
+Try changing the value of the `src` attribute to `"img/seoul.jpg"`. Now it shows!  
+This is how to indicate file paths relatively to the location of `index.html`.  
+  
+Let's try making another folder named `cities` inside the `img` folder and move `seoul.jpg` to that folder.  
+Now you will have to change the file address to `"img/cities/seoul.jpg"`.  
+What if your image is on a higher directory than the current directory?  
+We indicate a higher directory using `..` (dot dot).  
+Try moving your file in the same level where your `date-your name` folder is located.  
+Change the `src` attribute to `"../seoul.jpg"`.  
+  
+You can freely go through file paths to find your file!
+![relative paths](img/relative_path.png)  
+For example, let's say we want to access `logo.jpg` from `nick.html`.  
+The file path would be `../images/logo.jpg`.
+  
+### Notes
 Remember that HTML stands for Hyper**_Text_** Markup Language?  
-HTML marks up pure text.  
+HTML is consisted of pure text.  
 This means that images are not directly a part of a page like we use them in Word or Powerpoint.  
 The browser needs to collect the image from somewhere when encountering the `<img>` tag.  
-
-
-
-
-<h1>My Perfect Blog</h1>
-<h2>Seoul, the Lively Fascinating City</h2>
-Written at 17 July 2018
+  
+By nesting the `<img>` tag inside `<a>` tags, you can make the image itself a link to another page!
