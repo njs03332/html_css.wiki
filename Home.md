@@ -49,7 +49,7 @@ Further pages will be uploaded as the course unfolds.
   </tr>
 </table>
 
-## Programa (en)
+## Programa (es)
 <p><table style="width: 100%">
   <tr>
     <th>Semana</th>
