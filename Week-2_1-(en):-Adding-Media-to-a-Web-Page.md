@@ -1,6 +1,5 @@
 ### Notice
-1. Due to unstable network, we will not use C9.  
-Instead, we will use **VS code** from now.  
+1. Due to unstable network, we will not use C9. Instead, we will use **VS code** from now.  
 If you would like to keep your files, I recommend you to **bring a USB from home and save your files** or send them to your own email.  
 You can download [VS code](https://code.visualstudio.com/download) to practice or modify your codes at home.  
 VS code is a text editor that helps you with writing codes!  
@@ -9,6 +8,7 @@ It provides useful features like syntax highlighting, indentation, and a lot mor
   
 # Adding Media to a Web Page
 > Let's start adding images, audio, and video files to our page!  
+  
 Before starting, let's make a folder named `date-your name` in your computer (or your USB if you have one).  
 Open VS code and create a new file named `index.html` and save it in that folder.  
 Now we are ready to start!
