@@ -49,7 +49,12 @@ Much better!
 The `width` and `height` attributes have values as _pixels_.  
 Note that it's safe to have a width **less than 800 pixels** in most browsers.  
 You can check the ratio of width and height of your image and resize your image according to it.  
-
+  
+Alternatively, you can indicate the width and height of your image using %.
+```html
+<img src="seoul.jpg" width="100%">
+```
+This way the image will change its size as you resize the browser.
 ### Attributes of `<img>` tag
 alt src width height
 
