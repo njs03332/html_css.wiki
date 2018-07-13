@@ -96,6 +96,7 @@ This is how to indicate file paths relatively to the location of `index.html`.
   
 Let's try making another folder named `cities` inside the `img` folder and move `seoul.jpg` to that folder.  
 Now you will have to change the file address to `"img/cities/seoul.jpg"`.  
+  
 What if your image is on a higher directory than the current directory?  
 We indicate a higher directory using `..` (dot dot).  
 Try moving your file in the same level where your `date-your name` folder is located.  
