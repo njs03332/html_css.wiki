@@ -107,9 +107,9 @@ For example, let's say we want to access `logo.jpg` from `nick.html`.
 The file path would be `../images/logo.jpg`.
   
 ### Notes
-Remember that HTML stands for Hyper**_Text_** Markup Language?  
+* Images are not directly a part of a page like we use them in Word or Powerpoint.
+Remember that HTML stands for Hyper**Text** Markup Language?  
 HTML is consisted of pure text.  
-This means that images are not directly a part of a page like we use them in Word or Powerpoint.  
 The browser needs to collect the image from somewhere when encountering the `<img>` tag.  
   
-By nesting the `<img>` tag inside `<a>` tags, you can make the image itself a link to another page!
+* By nesting the `<img>` tag inside `<a>` tags, you can make the image itself a link to another page!
