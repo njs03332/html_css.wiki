@@ -233,7 +233,12 @@ The content of each article is inside `<p>` tags.
 But we might want to add style to each article content in a consistent way.  
 To do this, we can use the `<div>` tag with the `class` attribute like below.
 ```html
-    <div class="article-body">
+      <header>
+        <h2>Seoul, the city for Tech Junkies</h2>
+        <p>Posted on July 14, 2018</p>
+      </header>
+
+      <div class="article-body">
         <img src="img/seoul.jpg" width="100%">
         <p>
           Digital addicts will be relieved to know they’ll never have to wait too long for their internet fix in South Korea. The country was judged to have the world’s fastest internet connection speed for the 12th consecutive quarter last year, according to Akamai - the content delivery network (CDN) responsible for serving between 15 and 30 per cent of all web traffic.
@@ -244,6 +249,7 @@ To do this, we can use the `<div>` tag with the `class` attribute like below.
         <p>3 Comments | 2 Likes</p>
       </footer>
     </article>
+
 
     <article>
       <header>
@@ -261,12 +267,12 @@ To do this, we can use the `<div>` tag with the `class` attribute like below.
       </div>
 ```
 The value of the `class` attribute, `"article-body"` is a value that we created.  
-By making each article content have the same `class` value, we can later give styling to each article content easily in the same way.
+By making each article content have the same `class` value, we can later give style to each article content easily in the same way.
 
 ### `<span>` element
 We can say that `<div>` is the non-semantic version of **block level** semantic elements like `<header>`, `<footer>`, and `<article>`.  
 `<span>` is the non-semantic version of **in-line** elements `<strong>` and `<em>`.  
-While `<strong>` adds the semantic meaning that the content is important, and `<em>` adds the meaning that the content needs to be emphasized, the `<span>` tag does not have any semantic meaning by itself.  
+While `<strong>` adds the semantic meaning that the content is important, and `<em>` adds the meaning that the content needs to be emphasized, the `<span>` tag _does not_ have any semantic meaning by itself.  
 Just like the `<div>` tag, by using the `<span>` tag with the `class` attribute, we can add style to some content in a consistent way. 
   
 For example, we can add the `<span>` tag like below.
