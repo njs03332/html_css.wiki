@@ -1,13 +1,13 @@
-# HTML Tables
-> Let's learn how to make tables to effectively present data using HTML!
+# Tablas de HTML
+> Vamos a aprender a hacer tablas para mostrar los datos efectivamente en HTML!
   
-Let's say we want to add the following table to our second article in our `index.html` page.  
+Digamos que queremos agregar la siguiente tabla al segundo artículo en la página `index.html`.  
 ![busiest flights](img/flight_table.png)
-To present tables, we use the `<table>` tag.  
-Each row is indicated using the `<tr>` (table row) tag, while each table cell is indicated with the `<td>` (table data) tag.  
-The top row with the label of each column, can be made using the `<th>` (table header) tag instead of `<td>`.
+Para las tablas, utilizamos la etiqueta `<table>`.  
+Cada línea está indicada por la etiqueta `<tr>` (table row), y cada celda está indicada por la etiqueta `<td>` (table data).  
+La línea en el top con los nombres de cada columna puede aplicarse la etiqueta `<th>` (table header) en vez de la etiqueta `<td>`.
   
-Your code should look like this.  
+Ahora el código aparece como abajo.  
 ```html
         <table>
           <tr>
@@ -48,10 +48,10 @@ Your code should look like this.
           </tr>
         </table>
 ```
-It is a good practice to use `<thead>` and `<tbody>` tags to add semantic meaning.  
-The first row should go inside the `<thead>` element while the rest should go in the `<tbody>` element.  
-The reason we use these tags is to **add semantic meaning**, and for **styling purposes**. (Just like why we use semantic structural elements!)  
-We can also use a `<tfoot>` element for a column that goes on the very bottom.  
+Es una buena idea utilizar las etiquetas de `<thead>` y `<tbody>` para añadir el significado.  
+La primer línea va dentro del elemento `<thead>` mientras el resto va dentro del elemento `<tbody>`.  
+La razón por la cual utilizamos las etiquetas es para **agregar significado semántico**, y **para aplicar estilo**. (Igual como los objetivos de los elementos estructurales semánticos!)  
+También podemos utilizar el elemento `<tfoot>` para la columna que está de abajo de la tabla.  
 ```html
 <tfoot>
   <tr>
@@ -62,4 +62,4 @@ We can also use a `<tfoot>` element for a column that goes on the very bottom.
   </tr>
 <tfoot>
 ```
-> **Note:** No matter where you locate the `<tfoot>` element inside the `<table>` element, it will come at the very bottom of the table. 
+> **Nota:** No importa donde se pone el elemento `<tfoot>` dentro del elemento `<table>`. Siempre se aparece de abajo de la tabla.
