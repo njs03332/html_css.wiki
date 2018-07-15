@@ -11,6 +11,7 @@ While actually sending the data and saving it in the server is related to the ba
 Before starting, let's make a new file named `form.html`.  
   
 ## Form with Simple Input
+### Making Entries
 We use the `<form>` tag to indicate a whole form with one submit button.  
 An `<input>` tag creates an input entry, and we use the `<label>` tag to indicate the label of the entry. 
 ```html
@@ -45,6 +46,7 @@ So I recommend you to use the first practice.
   
 Let's add another label and input for last name.  
   
+### Making a Button
 Then we need to add the submit button. To do this, we use the `<input>` tag with the `type` attribute set as `"submit"`.  
 You can put the button label as the `value` attribute.   
 ```html
@@ -53,6 +55,7 @@ You can put the button label as the `value` attribute.
   
 Remember that the submit button will not actually work!  
 This is related to the back end, and here we are only making the part the user can view.  
+  
 However, there is one final attribute that we need to add to each of our inputs to make the form accessible to programming languages (back end) so they can actually do something useful with the data.  
 This is the `name` attribute.
 
