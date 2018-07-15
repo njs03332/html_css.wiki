@@ -6,7 +6,7 @@ To do this, we need entries and a submit button like below.
 <img src="img/facebook_signup.png" alt="facebook signup" width="50%">  
 
 While actually sending the data and saving it in the server is related to the back end, which is out of the scope of this course, showing the view and designing the user experience side like above is our job.  
-![front end and back end](img/front_back.png)
+<img src="img/front_back.png" alt="front end and back end" width="80%">  
   
 Before starting, let's make a new file named `form.html`.  
   
@@ -92,7 +92,7 @@ It is useful to use an `email` type input because
 If the user tries to submit text that is not in the form of an email, it will alert the user of this.  
 * It shows the right keyboard on touchscreen devices.  
 For touchscreen users, the `@` and `.` symbols will come out automatically on the onscreen keyboard when typing in an `email` type input.  
-<img src="img/touchscreen_email.jpg" alt="touchscreen email keyboard" width="50%">
+<img src="img/touchscreen_email.jpg" alt="touchscreen email keyboard" width="40%">
   
 ### Telephone Number
 We use the input type `"tel"` for entries for telephone numbers.  
@@ -104,7 +104,7 @@ Applying what we learned above, we can write the code below.
   <input type="submit" value="Save!">
 ```
 If we use the `<input>` tag with the `type` value `"tel"`, the onscreen keyboard will resemble that of when you are dialing a telephone number.  
-<img src="img/touchscreen_tel.jpg" alt="touchscreen dial keyboard" width="50%">
+<img src="img/touchscreen_tel.jpg" alt="touchscreen dial keyboard" width="40%">
   
 [See more types of inputs](https://www.w3schools.com/Html/html_form_input_types.asp)  
   
@@ -123,17 +123,17 @@ The user can write multiple lines or paragraphs by pressing enter inside the ent
 ## Choosing Between a Set of Options
 There are 3 types of form fields which let users choose between a set of options.  
 1. Select (dropdown)  
-![select example](img/select_example.png)  
+<img src="img/select_example.png" alt="select example" width="50%">  
 The selectbox is useful when 
 * users already know what they are going to select
 * there are so many options that might cover a lot of space  
 2. Radio  
-![radio example](img/radio_example.png)  
+<img src="img/radio_example.png" alt="radio example" width="50%">  
 The radio field is useful when 
 * it is an important decison
 * there are few options and the screen can afford it  
 3. Checkbox  
-![checkbox example](img/checkbox_example.png)  
+<img src="img/checkbox_example.png" alt="checkbox example" width="50%">  
 The checkbox field is useful when you want to let the user select 2 or more fields simultaneously.  
 
 ### Select Field
