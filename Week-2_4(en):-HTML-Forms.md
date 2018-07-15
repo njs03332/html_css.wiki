@@ -89,7 +89,7 @@ It is useful to use an `email` type input because
 If the user tries to submit text that is not in the form of an email, it will alert the user of this.  
 * It shows the right keyboard on touchscreen devices.  
 For touchscreen users, the `@` and `.` symbols will come out automatically on the onscreen keyboard when typing in an `email` type input.  
-![touchscreen_email](img/touchscreen_email.jpg)
+<img src="img/touchscreen_email.jpg" alt="touchscreen email keyboard" width="50%">
   
 ### Telephone Number
 We use the input type `"tel"` for entries for telephone numbers.  
@@ -101,7 +101,7 @@ Applying what we learned above, we can write the code below.
   <input type="submit" value="Save!">
 ```
 If we use the `<input>` tag with the `type` value `"tel"`, the onscreen keyboard will resemble that of when you are dialing a telephone number.  
-![touchscreen dial keyboard](img/touchscreen_tel.jpg)  
+<img src="img/touchscreen_tel.jpg" alt="touchscreen dial keyboard" width="50%">
   
 [See more types of inputs](https://www.w3schools.com/Html/html_form_input_types.asp)  
   
