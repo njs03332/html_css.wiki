@@ -123,17 +123,20 @@ The user can write multiple lines or paragraphs by pressing enter inside the ent
 ## Choosing Between a Set of Options
 There are 3 types of form fields which let users choose between a set of options.  
 1. Select (dropdown)  
-<img src="img/select_example.png" alt="select example" width="50%">  
+<img src="img/select_example.png" alt="select example" width="50%">
+  
 The selectbox is useful when 
 * users already know what they are going to select
 * there are so many options that might cover a lot of space  
 2. Radio  
-<img src="img/radio_example.png" alt="radio example" width="50%">  
+<img src="img/radio_example.png" alt="radio example" width="80%">
+  
 The radio field is useful when 
 * it is an important decison
 * there are few options and the screen can afford it  
 3. Checkbox  
-<img src="img/checkbox_example.png" alt="checkbox example" width="50%">  
+<img src="img/checkbox_example.png" alt="checkbox example" width="80%">
+  
 The checkbox field is useful when you want to let the user select 2 or more fields simultaneously.  
 
 ### Select Field
