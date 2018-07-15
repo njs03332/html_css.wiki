@@ -62,4 +62,4 @@ We can also use a `<tfoot>` element for a column that goes on the very bottom.
   </tr>
 <tfoot>
 ```
-No matter where you locate the `<tfoot>` element inside the `<table>` element, it will come at the very bottom of the table. 
+> **Note:** No matter where you locate the `<tfoot>` element inside the `<table>` element, it will come at the very bottom of the table. 
