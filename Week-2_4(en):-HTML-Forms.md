@@ -110,9 +110,9 @@ If we use the `<input>` tag with the `type` value `"tel"`, the onscreen keyboard
   
 ### Receiving Multiple Lines of Text
 There is a special tag `<textarea>` for entries in which you want to receive multiple lines of text.  
-The `<textarea>` tag is not an empty element, as opposed to the `<input>` element.  
-By putting content inside a `<textarea>` element, we can set the default input of the entry.  
-In addition, the `<textarea>` element does not need the `type` attribute, because it is its own unique element.  
+* The `<textarea>` tag is not an empty element, as opposed to the `<input>` element.  
+* By putting content inside a `<textarea>` element, we can set the default input of the entry.  
+* The `<textarea>` element does not need the `type` attribute, because it is its own unique element.  
 ```html
 <label for="yourMessage">Your Message:</label>
 <textarea id="yourMessage" name="yourMessage">Thank you.</textarea>
@@ -177,13 +177,12 @@ By typing the code below, you will be able to see a single radio button on your 
 ```
 Let's add labels.  
 ```html
-  <legend>Which menu do you prefer? (choose one)</legend>
   <input type="radio" id="fish"><label for="fish">Fish</label>
   <input type="radio" id="vegetables"><label for="vegetables">Vegetables</label>
   <input type="radio" id="salad"><label for="salad">Salad</label>
 ```
   
-By adding the same name to each `<input>` elements, the browser will know that the three options are associated and that the user should be able to select only one of the three.  
+By adding the same name to each `<input>` elements, the browser will know that the three options are **associated** and that the user should be able to **select only one** of the three.  
 Also, just like when using select fields, we need to indicate the actual data to be sent to the server using the `value` attribute. 
 ```html
   <input type="radio" id="fish" name="favoriteMenu" value="menu1"><label for="fish">Fish</label>
