@@ -1,10 +1,10 @@
 # Semántica & Organización
-> Ahora vamos a aprender a utilizar las etiquetas que añadan significados o que ayuden Now let's learn to use tags that add semantic meaning or help organize our page!  
+> Ahora vamos a aprender a utilizar las etiquetas que añadan significados o que ayuden a organizar la página!  
   
-_Structural elements_ are elements that contain other elements and give additional semantic meaning or organization to parts of our web page.  
+_Elementos Estructrales(Structural elements)_ son elementos que contengan otros elementos y agreguen significados o orginización a la página.  
   
-## Semantic Structural Elements
-Copy and paste the following code to your `index.html` file.
+## Elemento Estructural Semántico (Semantic Structural Elements)
+Copien y peguen el siguiente código a su archivo de `index.html`.
 ```html
 <!DOCTYPE html>
 <html>
@@ -44,23 +44,23 @@ Copy and paste the following code to your `index.html` file.
   </body>
 </html>
 ```
-Try viewing it on the browser.  
-We can use semantic structural elements to add semantic meaning to chunks of the page.  
-### `<article>` tag
-The `<article>` tag is for a content that can stand on its own, without any other content on the page.  
-In our code, we can say we have two articles, each consisted of a title, date, text, and the number of comments and likes on the bottom of each article (_metadata_).  
+Vamos a mostrarlo en el navegador.  
+Podemos utilizar el elemento estructural semántico para añadir significado a los pedazos de la página.  
+### Etiqueta `<article>` 
+La etiqueta `<article>` es para un contenido que es independiente.  
+En el código que tenemos, tenemos dos artículos, y cada uno tiene título, fecha, texto y el número de comentarios y likes en el final del artículo (_metadata_).  
   
-### `<header>` tag
-The `<header>` tag is used for headers.  
-In the case of our code, the title and slogan of our blog can be considered as the header of the whole page.  
-Also the article title and date have the semantic meaning of headers of each article, so they can be wrapped with `<header>` tags.  
+### Etiqueta `<header>` 
+La etiqueta `<header>` se usa para los encabezados.  
+En el código que tenemos, el título y la consigna(slogan) de nuestro blog puede ser el encabezado de la página. 
+En la misma manera, el título y la fecha de cada artículo puede ser el encabezado de cada artículo. Por eso podemos envolverlo con las etiquetas `<header>`.  
   
-### `<footer>` tag
-The `<footer>` tag is used for footers.  
-In the case of our code, the corporation name on the bottom can be considered as the footer of the whole page.  
-Also the metadata has the semantic meaning of a footer of each article, so they can be wrapped with `<footer>` tags.  
+### Etiqueta `<footer>` 
+La etiqueta `<footer>` se usa para los pies de página.
+En el código que tenemos, el nombre de la corporación de abajo de la página puede ser el pie de página.
+El metadata también puede ser el pie de página para cada artículo, por eso vamos a envolverlo con la etiqueta `<footer>`.  
   
-Your code should look like this now.  
+Ahora el código parece como abajo.  
 ```html
 <!DOCTYPE html>
 <html>
@@ -114,18 +114,18 @@ Your code should look like this now.
   </body>
 </html>
 ```
-### Note
-One page should contain only one header and one footer at its highest level.  
-Also, one chunk of code should have only one header and footer at its highest level.  
+### Notas
+Una página debe contener solo un encabezado y un pie de página en el nivel más alto.  
+También, un pedazo de código debe tener solo un encabezado y un pie de página en el nivel más alto.  
   
-You might not see changes in what you see in the browser now.  
-However, it is meaningful to add semantic structural elements to your code because
-* You can easily recognize the whole logical structure of the page from the name of the elements. 
-* You can add style to your elements in a consistent way. (We will get to this in CSS!)
+No se ven los cambios en el navegador.  
+Pero, es buena idea tener los elementos estructurales semánticos en su código porque
+* Pueden identificar la estructura de la página fácilmente desde los nombres de los elementos. 
+* Pueden añadir estilos a sus elementos en una manera coherente. (Lo aprenderemos en CSS!)
 
-## Navigating through pages
-The `<nav>` tag is used for navigating through pages. In order to do this, let's make 2 more pages, each named `about.html` and `memo.html`.  
-Let's put the following code to each file.
+## Navegar entre las páginas
+La etiqueta `<nav>` se usa para navegar entre las páginas. Para hacer eso, vamos a crear dos página más, nombradas `about.html` y `memo.html`.  
+Vamos a agregar el siguiente código a cada archivo.
 
 #### `about.html`
 ```html
@@ -203,7 +203,7 @@ Let's put the following code to each file.
 </html>
 ```
   
-Now let's make a navigation bar using the `<nav>` tag on the top of `index.html` page.
+Ahora, vamos a crear la barra de navegación usando la etiqueta `<nav>` en el top de la página `index.html`.
 ```html
 <header>
   <h1>My Blog</h1>
@@ -220,18 +220,18 @@ Now let's make a navigation bar using the `<nav>` tag on the top of `index.html`
 Let's add the same code to `about.html` and `memo.html`!  
 Now we can freely navigate through pages.
 
-## `<div>` and `<span>` Elements
-_Non-semantic structural elements_ are structural elements that have no semantic meaning, but is used for organizing the page.  
+## Elmento `<div>` y Elemento `<span>`
+_Los elementos estructurales no semánticos(Non-semantic structural elements)_ son elementos estructurales que no tengan significados pero se usa para organizar las páginas.  
 
-### `<div>` element
-One of them is the `<div>` element.  
-The `<div>` element is is a *block* level element used to divide a page into chunks. Unlike `<header>`, `<footer>`, or `<article>`, the `<div>` tag does not have any meaning but just that it divides parts of the page.  
-When there is no semantic structural element to fit a job related to dividing the page into sections, we can use the `<div>` element for fallback.  
+### Elemento `<div>` 
+Uno de ellos es el elemento `<div>`.  
+El elemento `<div>` es elemento de nivel *block* y se usa para dividir la página a los pedazos. A diferencia de `<header>`, `<footer>`, o `<article>`, la etiqueta `<div>` no tiene ningún significado pero solo divide las partes de la página.  
+Cuando no hay un elemento estructural semántico para dividir la página a las secciones, podemos utilizar el elemento `<div>`.
   
-Let's look at our `index.html` page. Where could we add the `<div>` tag?  
-The content of each article is inside `<p>` tags.  
-But we might want to add style to each article content in a consistent way.  
-To do this, we can use the `<div>` tag with the `class` attribute like below.
+Vamos a ver la página `index.html`. Dónde podemos añadir la etiqueta `<div>`?  
+El contenido de cada artículo está dentro de la etiqueta `<p>`.  
+Pero, digamos que queremos añadir estilo a cada contenido de artículo en la manera coherente.  
+En este caso, podemos utilizar la etiqueta `<div>` con el atributo `class` como abajo.
 ```html
       <header>
         <h2>Seoul, the city for Tech Junkies</h2>
@@ -266,16 +266,16 @@ To do this, we can use the `<div>` tag with the `class` attribute like below.
         </p>
       </div>
 ```
-The value of the `class` attribute, `"article-body"` is a value that we created.  
-By making each article content have the same `class` value, we can later give style to each article content easily in the same way.
+El valor del atributo `class` es `"article-body"` que hicimos nosotros.  
+Si cada artículo tiene el mismo valor en el atributo `class`, podemos añadir estilo a cada artículo en la manera coherente.
 
-### `<span>` element
-We can say that `<div>` is the non-semantic version of **block level** semantic elements like `<header>`, `<footer>`, and `<article>`.  
-`<span>` is the non-semantic version of **in-line** elements `<strong>` and `<em>`.  
-While `<strong>` adds the semantic meaning that the content is important, and `<em>` adds the meaning that the content needs to be emphasized, the `<span>` tag _does not_ have any semantic meaning by itself.  
-Just like the `<div>` tag, by using the `<span>` tag with the `class` attribute, we can add style to some content in a consistent way. 
+### Elemento `<span>` 
+El `<div>` es la versión no semántica del elemento semántico de **block level** como `<header>`, `<footer>`, y `<article>`.  
+El `<span>` es la versión no semántica del elemento de **in-line** como `<strong>` y `<em>`.  
+Mientras `<strong>` y `<em>` agrega el significado que el contenido es importante, la etiqueta `<span>` _no tiene_ ningún significado.  
+Como la etiqueta `<div>`, podemos usar la etiqueta `<span>` con el atributo `class` para añadir estilo al contenido en la manera coherente. 
   
-For example, we can add the `<span>` tag like below.
+Por ejemplo, podemos usar la etiqueta `<span>` como abajo.
 ```html
 <span class="south-korea">South Korea</span>
 ```
