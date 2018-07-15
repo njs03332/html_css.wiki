@@ -1,5 +1,5 @@
-# Semantics & Organization
-> Now let's learn to use tags that add semantic meaning or help organize our page!  
+# Semántica & Organización
+> Ahora vamos a aprender a utilizar las etiquetas que añadan significados o que ayuden Now let's learn to use tags that add semantic meaning or help organize our page!  
   
 _Structural elements_ are elements that contain other elements and give additional semantic meaning or organization to parts of our web page.  
   
