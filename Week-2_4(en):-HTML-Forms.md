@@ -76,7 +76,7 @@ We use the `name` attribute for each input field (excluding the one for submit b
 ### Email
 While you can simply use the `"text"` type `<input>` tag to receive an email from the user, there is a special element type of input specifically for emails, which is the `"email"` type.
 ```html
-<input type="email>
+<input type="email">
 ```
   
 Let's add tags and right attributes as we learned above to complete the form. 
@@ -122,17 +122,17 @@ The user can write multiple lines or paragraphs by pressing enter inside the ent
   
 ## Choosing Between a Set of Options
 There are 3 types of form fields which let users choose between a set of options.  
-1. Select (dropdown)
+1. Select (dropdown)  
 ![select example](img/select_example.png)  
 The selectbox is useful when 
 * users already know what they are going to select
 * there are so many options that might cover a lot of space  
-2. Radio
+2. Radio  
 ![radio example](img/radio_example.png)  
 The radio field is useful when 
 * it is an important decison
 * there are few options and the screen can afford it  
-3. Checkbox
+3. Checkbox  
 ![checkbox example](img/checkbox_example.png)  
 The checkbox field is useful when you want to let the user select 2 or more fields simultaneously.  
 
