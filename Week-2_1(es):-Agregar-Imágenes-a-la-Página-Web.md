@@ -98,7 +98,7 @@ Ahora, cambien la dirección del archivo como `"img/cities/seoul.jpg"`.
 Qúe pasaría si la imagen esté en un directorio más algo que el directorio actual?  
 Se usa `..` (dot dot) para indicar un directorio más alto. 
 Desplacen el archivo al mismo nivel donde la carpeta de `fecha-su nombre` está situado.  
-Cambien el atributo `src` a "../seoul.jpg"`.  
+Cambien el atributo `src` a `"../seoul.jpg"`.  
   
 Pueden navegar la ruta de los archivos para buscar sus archivos!
 ![relative paths](img/relative_path.png)  
