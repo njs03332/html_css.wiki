@@ -5,7 +5,7 @@ There are times we need to make the user fill in some information and submit it 
 To do this, we need entries and a submit button like below.  
 ![facebook signup](img/facebook_signup.png)
 While actually sending the data and saving it in the server is related to the back end, which is out of the scope of this course, showing the view and designing the user experience side like above is our job.  
-![front end and back end](img/front_back.png)
+<img href="front_back.png" alt="front end and back end" width = 30%>
   
 Before starting, let's make a new file named `form.html`.  
   
