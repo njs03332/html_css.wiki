@@ -2,7 +2,7 @@
 > Vamos a crear formularios en HTML donde los usuarios pueden llenar los datos! 
   
 De vez en cuando los usuarios tienen que llenar la información y enviarla al servidor.  
-Para hacerlo, necesitamos entradas y botón para enviar como abajo.  
+Para hacerlo, necesitamos entradas y un botón para enviar como se muestra abajo.  
 <img src="img/facebook_signup.png" alt="facebook signup" width="50%">  
 
 Mandar datos y guardarlos es el trabajo de back end, que no es el tema de nuestro curso. Pero, diseñar el formulario es el trabajo de front end.  
@@ -13,7 +13,7 @@ Antes de empezar, vamos a crear un archivo nuevo nombrado `form.html`.
 ## Formulario con Entrada Simple
 ### Crear Entradas
 Utilizamos la etiqueta `<form>` para indicar un formulario total con un botón de enviar.  
-La etiqueta `<input>` crea un entranda y la etiqueta `<label>` muestra la etiqueta de la entrada. 
+La etiqueta `<input>` crea un entrada y la etiqueta `<label>` muestra la etiqueta de la entrada. 
 ```html
 <form>
   <label>First Name:</label>
@@ -21,7 +21,7 @@ La etiqueta `<input>` crea un entranda y la etiqueta `<label>` muestra la etique
 </form>
 ```
 Como pueden ver, el elemento `<input>` es un elemento vacío (empty element).  
-Se ve bien porque la etiqueta y la entrada están situadas una al lado del otra.  
+Se ve bien porque la etiqueta y la entrada están situadas una al lado de la otra.  
 Pero necesitamos conectar la etiqueta de la entrada al elemento `<input>` en el código.  
 Queremos mover el cursor automáticamente a la entrada(field) cuando hacemos el clic en el nombre de la etiqueta.  
 Para hacerlo, utilizamos el atributo `for` en la etiqueta `<label>` como un valor y ponemos el mismo valor en el atributo `id` de la etiqueta `<input>`. 
@@ -32,7 +32,7 @@ Para hacerlo, utilizamos el atributo `for` en la etiqueta `<label>` como un valo
 </form>
 ```
 Vamos a revisarlo en el navegador!  
-También es posible conectar la entrada y la etiqueta si hacemos nesting el elmento `<input>` dentro del elemento `<label>` como abajo.  
+También es posible conectar la entrada y la etiqueta si hacemos nesting el elemento `<input>` dentro del elemento `<label>` como se muestra abajo.  
 ```html
 <form>
   <label for="firstName">
@@ -44,7 +44,7 @@ También es posible conectar la entrada y la etiqueta si hacemos nesting el elme
 Los resultados de dos códigos parecen iguales, pero el segundo código _no funciona en algunos lectores de pantallas._  
 Por eso les recomiendo utilizar el primer código.  
   
-Vamos agregar otra etiqueta y entrada para apellido.  
+Vamos agregar otra etiqueta y entrada para el apellido.  
   
 ### Crear Botón
 Ahora, necesitamos un botón para enviar. Para hacerlo, utilizamos la etiqueta `<input>` con el atributo `type` con su valor `"submit"`.  
@@ -54,12 +54,12 @@ Pueden poner la etiqueta del botón usando el atributo `value`.
 ```
   
 Recuerden que el botón no va a funcionar en realidad!  
-Porque es relacionado a back end, y en este curso estamos construyendo la parte que los usuarios ven que es front end.  
+Porque está relacionado a back end, y en este curso estamos construyendo la parte que los usuarios ven que es front end.  
   
-Pero, hay un atributo que necesitamos agregar a cada entrada para que el formulario sea accesible al los idiomas de programación (back end) para que pueda utilizar los datos.  
-Por este propósitom existe el atributo `name`.
+Pero, hay un atributo que necesitamos agregar a cada entrada para que el formulario sea accesible a los idiomas de programación (back end) para que pueda utilizar los datos.  
+Por este propósito existe el atributo `name`.
 
-Utilizamos el atributo `name` para cada entrada(salvo una para el botón) para indicar el nombre de cada entrada.Y entonces el desarrollador de back end puede acceder cada entrada.  
+Utilizamos el atributo `name` para cada entrada(salvo una para el botón) para indicar el nombre de cada entrada.Y entonces el desarrollador de back end puede acceder a cada entrada.  
 ```html
 <form>
   <label for="firstName">First Name:</label>
@@ -87,7 +87,7 @@ Vamos a agregar las etiquetas y los atributos que hemos aprendido para completar
   <input type="submit" value="Save!"> 
 ```
   
-Es útil usar el tipoI `email` porque
+Es útil usar el tipo `email` porque:
 * El navegador automáticamente valida los datos.  
 Si ponen un texto que no tenga el formulario de correo, lo va a avisar a los usuarios.  
 * Muestra el teclado adecuado en los aparatos táctiles.  
@@ -96,7 +96,7 @@ En las pantallas táctiles, saldrán `@` y `.` automáticamente en el teclado.
   
 ### Número de Teléfono
 Utilizamos el tipo(type) `"tel"` para poner los números de teléfono.  
-Podemos escribir el código como abajo.  
+Podemos escribir el código como se muestra abajo.  
 ```html
   <label for="telephone">Telephone:</label>
   <input type="tel" id="telephone" name = "telephone">
@@ -110,8 +110,8 @@ Si utilizamos la etiqueta `<input>` con el valor de `type` como `"tel"`, saldrá
   
 ### Recibir Varias Líneas de Texto
 Cuando queremos recibir más que una línea de texto, utilizamos la etiqueta `<textarea>`.  
-* Al contrario al elemento `<input>`, la etiqueta `<textarea>` no es el elemento vacío(empty element).
-* Podemos establecer un valor por defecto(default) por poniendo un contenido dentro del elemento `<textarea>`.
+* Al contrario al elemento `<input>`, la etiqueta `<textarea>` no es un elemento vacío(empty element).
+* Podemos establecer un valor por defecto(default) colocando un contenido dentro del elemento `<textarea>`.
 * El elemento `<textarea>` no requiere el atributo `type`.  
 ```html
 <label for="yourMessage">Your Message:</label>
@@ -125,15 +125,15 @@ Hay 3 tipos de formularios en que los usuarios pueden elegir opciónes.
 1. Select (dropdown)  
 <img src="img/select_example.png" alt="select example" width="50%">
   
-El selectbox es útil cuando 
-* los usuarios ya saben que van a elegir
-* hay muchas opciónes y es difícil mostrarlas todas en una pantalla  
+El selectbox es útil cuando:
+* Los usuarios ya saben que van a elegir
+* Hay muchas opciones y es difícil mostrarlas todas en una pantalla  
 2. Radio  
 <img src="img/radio_example.png" alt="radio example" width="80%">
   
-El radio es útil cuandon 
-* es una decisión importante(tienen que ver todas las opciónes)
-* solo hay pocas opciónes y se puede mostrarlas todas en una pantalla 
+El radio es útil cuando: 
+* Es una decisión importante(tienen que ver todas las opciónes)
+* Solo hay pocas opciónes y se pueden mostrar todas en una pantalla 
 3. Checkbox  
 <img src="img/checkbox_example.png" alt="checkbox example" width="80%">
   
@@ -174,7 +174,7 @@ Vamos a agregar la etiqueata para el grupo de opciónes y conectar la etiqueta c
 ```
   
 ### Radio Field
-Con el código abajo, pueden ver un botón de radio en el navegador. 
+Con el código de abajo, pueden ver un botón de radio en el navegador. 
 ```html
 <input type="radio">
 ```
@@ -185,7 +185,7 @@ Vamos a agregar las etiquetas.
   <input type="radio" id="salad"><label for="salad">Salad</label>
 ```
   
-Si ponemos el mismo nombre a cada elemento `<input>`, el navegador sabrá que las tres opciónes son **relacionadas** y que los usuarios tiene que elegir **solo una opción** entre las tres.  
+Si ponemos el mismo nombre a cada elemento `<input>`, el navegador sabrá que las tres opciones están **relacionadas** y que los usuarios tiene que elegir **solo una opción** entre las tres.  
 También, necesitamos indicar el dato verdadero para enviar al servidor usando el atributo `value`. 
 ```html
   <input type="radio" id="fish" name="favoriteMenu" value="menu1"><label for="fish">Fish</label>
@@ -193,7 +193,7 @@ También, necesitamos indicar el dato verdadero para enviar al servidor usando e
   <input type="radio" id="salad" name="favoriteMenu" value="menu3"><label for="salad">Salad</label>
 ```
   
-Ahora vamos a agregar las preguntas para los grupos de opciónes.  
+Ahora vamos a agregar las preguntas para los grupos de opciones.  
 Utilizamos la etiqueta `<legend>` para escribir la pregunta y la etiqueta `<fieldset>` para envolver la pregunta y las opciónes.  
 ```html
 <fieldset>
@@ -205,7 +205,7 @@ Utilizamos la etiqueta `<legend>` para escribir la pregunta y la etiqueta `<fiel
 ```
   
 ### Checkbox Field
-El checkbox field es casi igual con el radio field.  
+El checkbox field es casi igual que el radio field.  
 Solo utilizamos `checkbox` en vez de `radio`.  
 ```html
 <fieldset>
