@@ -1,38 +1,38 @@
 # HTML Forms
-> Let's learn how to make HTML forms where users can enter different data into different fields! 
+> Vamos a crear formularios en HTML donde los usuarios pueden llenar los datos! 
   
-There are times we need to make the user fill in some information and submit it to the server.  
-To do this, we need entries and a submit button like below.  
+De vez en cuando los usuarios tienen que llenar la información y enviarla al servidor.  
+Para hacerlo, necesitamos entradas y botón para enviar como abajo.  
 <img src="img/facebook_signup.png" alt="facebook signup" width="50%">  
 
-While actually sending the data and saving it in the server is related to the back end, which is out of the scope of this course, showing the view and designing the user experience side like above is our job.  
+Mandar datos y guardarlos es el trabajo de back end, que no es el tema de nuestro curso. Pero, diseñar el formulario es el trabajo de front end.  
 <img src="img/front_back.png" alt="front end and back end" width="80%">  
   
-Before starting, let's make a new file named `form.html`.  
+Antes de empezar, vamos a crear un archivo nuevo nombrado `form.html`.  
   
-## Form with Simple Input
-### Making Entries
-We use the `<form>` tag to indicate a whole form with one submit button.  
-An `<input>` tag creates an input entry, and we use the `<label>` tag to indicate the label of the entry. 
+## Formulario con Entrada Simple
+### Crear Entradas
+Utilizamos la etiqueta `<form>` para indicar un formulario total con un botón de enviar.  
+La etiqueta `<input>` crea un entranda y la etiqueta `<label>` muestra la etiqueta de la entrada. 
 ```html
 <form>
   <label>First Name:</label>
   <input type="text">
 </form>
 ```
-As you can see, the `<input>` element is an empty element.  
-This might look good since the label and the entry comes side by side visually.  
-But we need to associate the label of the input and the `<input>` element in a code perspective.  
-We want to make the cursor automatically move to the field when we click on the label name.  
-To do this, we set a `for` attribute of the `<label>` tag as some kind of value and give the same value to the `id` attribute of the `<input>` tag. 
+Como pueden ver, el elemento `<input>` es un elemento vacío (empty element).  
+Se ve bien porque la etiqueta y la entrada están situadas una al lado del otra.  
+Pero necesitamos conectar la etiqueta de la entrada al elemento `<input>` en el código.  
+Queremos mover el cursor automáticamente a la entrada(field) cuando hacemos el clic en el nombre de la etiqueta.  
+Para hacerlo, utilizamos el atributo `for` en la etiqueta `<label>` como un valor y ponemos el mismo valor en el atributo `id` de la etiqueta `<input>`. 
 ```html
 <form>
   <label for="firstName">First Name:</label>
   <input type="text" id="firstName">
 </form>
 ```
-Check it on your browser!  
-An alternative way to associate the label and the entry is to nest the `<input>` element inside the `<label>` element like below.  
+Vamos a revisarlo en el navegador!  
+También es posible conectar la entrada y la etiqueta si hacemos nesting el elmento `<input>` dentro del elemento `<label>` como abajo.  
 ```html
 <form>
   <label for="firstName">
@@ -41,25 +41,25 @@ An alternative way to associate the label and the entry is to nest the `<input>`
   </label>
 </form>
 ```
-This looks exactly same as the prior code, but this code syntax is _not supported on some screen readers._  
-So I recommend you to use the first practice.  
+Los resultados de dos códigos parecen iguales, pero el segundo código _no funciona en algunos lectores de pantallas._  
+Por eso les recomiendo utilizar el primer código.  
   
-Let's add another label and input for last name.  
+Vamos agregar otra etiqueta y entrada para apellido.  
   
-### Making a Button
-Then we need to add the submit button. To do this, we use the `<input>` tag with the `type` attribute set as `"submit"`.  
-You can put the button label as the `value` attribute.   
+### Crear Botón
+Ahora, necesitamos un botón para enviar. Para hacerlo, utilizamos la etiqueta `<input>` con el atributo `type` con su valor `"submit"`.  
+Pueden poner la etiqueta del botón usando el atributo `value`.   
 ```html
 <input type="submit" value="Save!">
 ```
   
-Remember that the submit button will not actually work!  
-This is related to the back end, and here we are only making the part the user can view.  
+Recuerden que el botón no va a funcionar en realidad!  
+Porque es relacionado a back end, y en este curso estamos construyendo la parte que los usuarios ven que es front end.  
   
-However, there is one final attribute that we need to add to each of our inputs to make the form accessible to programming languages (back end) so they can actually do something useful with the data.  
-This is the `name` attribute.
+Pero, hay un atributo que necesitamos agregar a cada entrada para que el formulario sea accesible al los idiomas de programación (back end) para que pueda utilizar los datos.  
+Por este propósitom existe el atributo `name`.
 
-We use the `name` attribute for each input field (excluding the one for submit button) to indicate the name of each entry, by which the back end developer will access each entry.  
+Utilizamos el atributo `name` para cada entrada(salvo una para el botón) para indicar el nombre de cada entrada.Y entonces el desarrollador de back end puede acceder cada entrada.  
 ```html
 <form>
   <label for="firstName">First Name:</label>
@@ -72,14 +72,14 @@ We use the `name` attribute for each input field (excluding the one for submit b
 </form>
 ```
   
-## Different Types of Inputs
+## Varios Tipos de Entradas
 ### Email
-While you can simply use the `"text"` type `<input>` tag to receive an email from the user, there is a special element type of input specifically for emails, which is the `"email"` type.
+Pueden usar la etiqueta `<input>` con el tipo(type) `"text"` para recibir correos de los usuarios. Pero existe un tipo de elemento especial solo para los correos, se llama tipo(type) `"email"`.
 ```html
 <input type="email">
 ```
   
-Let's add tags and right attributes as we learned above to complete the form. 
+Vamos a agregar las etiquetas y los atributos que hemos aprendido para completar el formulario. 
 ```html
   <label for="email">Email:</label>
   <input type="email" id="email" name="email">
@@ -87,26 +87,26 @@ Let's add tags and right attributes as we learned above to complete the form.
   <input type="submit" value="Save!"> 
 ```
   
-It is useful to use an `email` type input because
-* The browser automatically validates the content.  
-If the user tries to submit text that is not in the form of an email, it will alert the user of this.  
-* It shows the right keyboard on touchscreen devices.  
-For touchscreen users, the `@` and `.` symbols will come out automatically on the onscreen keyboard when typing in an `email` type input.  
+Es útil usar el tipoI `email` porque
+* El navegador automáticamente valida los datos.  
+Si ponen un texto que no tenga el formulario de correo, lo va a avisar a los usuarios.  
+* Muestra el teclado adecuado en los aparatos táctiles.  
+En las pantallas táctiles, saldrán `@` y `.` automáticamente en el teclado.  
 <img src="img/touchscreen_email.jpg" alt="touchscreen email keyboard" width="40%">
   
-### Telephone Number
-We use the input type `"tel"` for entries for telephone numbers.  
-Applying what we learned above, we can write the code below.  
+### Número de Teléfono
+Utilizamos el tipo(type) `"tel"` para poner los números de teléfono.  
+Podemos escribir el código como abajo.  
 ```html
   <label for="telephone">Telephone:</label>
   <input type="tel" id="telephone" name = "telephone">
 
   <input type="submit" value="Save!">
 ```
-If we use the `<input>` tag with the `type` value `"tel"`, the onscreen keyboard will resemble that of when you are dialing a telephone number.  
+Si utilizamos la etiqueta `<input>` con el valor de `type` como `"tel"`, saldrán los números para marcar el número de teléfono.  
 <img src="img/touchscreen_tel.jpg" alt="touchscreen dial keyboard" width="40%">
   
-[See more types of inputs](https://www.w3schools.com/Html/html_form_input_types.asp)  
+[Otros tipos de entradas](https://www.w3schools.com/Html/html_form_input_types.asp)  
   
 ### Receiving Multiple Lines of Text
 There is a special tag `<textarea>` for entries in which you want to receive multiple lines of text.  
