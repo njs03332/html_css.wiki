@@ -108,17 +108,17 @@ Si utilizamos la etiqueta `<input>` con el valor de `type` como `"tel"`, saldrá
   
 [Otros tipos de entradas](https://www.w3schools.com/Html/html_form_input_types.asp)  
   
-### Receiving Multiple Lines of Text
-There is a special tag `<textarea>` for entries in which you want to receive multiple lines of text.  
-* The `<textarea>` tag is not an empty element, as opposed to the `<input>` element.  
-* By putting content inside a `<textarea>` element, we can set the default input of the entry.  
-* The `<textarea>` element does not need the `type` attribute, because it is its own unique element.  
+### Recibir Varias Líneas de Texto
+Cuando queremos recibir más que una línea de texto, utilizamos la etiqueta `<textarea>`.  
+* Al contrario al elemento `<input>`, la etiqueta `<textarea>` no es el elemento vacío(empty element).
+* Podemos establecer un valor por defecto(default) por poniendo un contenido dentro del elemento `<textarea>`.
+* El elemento `<textarea>` no requiere el atributo `type`.  
 ```html
 <label for="yourMessage">Your Message:</label>
 <textarea id="yourMessage" name="yourMessage">Thank you.</textarea>
 ```
-Check it on your browser!  
-The user can write multiple lines or paragraphs by pressing enter inside the entry.  
+Vamos a revisarlo en el navegador!  
+Los usuarios pueden escribir varias líneas o párrafos si pulsan enter en la entrada.  
   
 ## Choosing Between a Set of Options
 There are 3 types of form fields which let users choose between a set of options.  
