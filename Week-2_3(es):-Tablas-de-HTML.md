@@ -51,7 +51,7 @@ Ahora el código aparece como abajo.
 Es una buena idea utilizar las etiquetas de `<thead>` y `<tbody>` para añadir el significado.  
 La primer línea va dentro del elemento `<thead>` mientras el resto va dentro del elemento `<tbody>`.  
 La razón por la cual utilizamos las etiquetas es para **agregar significado semántico**, y **para aplicar estilo**. (Igual como los objetivos de los elementos estructurales semánticos!)  
-También podemos utilizar el elemento `<tfoot>` para la columna que está de abajo de la tabla.  
+También podemos utilizar el elemento `<tfoot>` para la columna que está debajo de la tabla.  
 ```html
 <tfoot>
   <tr>
@@ -62,4 +62,4 @@ También podemos utilizar el elemento `<tfoot>` para la columna que está de aba
   </tr>
 <tfoot>
 ```
-> **Nota:** No importa donde se pone el elemento `<tfoot>` dentro del elemento `<table>`. Siempre se aparece de abajo de la tabla.
+> **Nota:** No importa donde se pone el elemento `<tfoot>` dentro del elemento `<table>`. Siempre se aparece debajo de la tabla.
