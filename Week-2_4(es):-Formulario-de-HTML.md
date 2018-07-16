@@ -1,4 +1,4 @@
-# HTML Forms
+# Formularios de HTML
 > Vamos a crear formularios en HTML donde los usuarios pueden llenar los datos! 
   
 De vez en cuando los usuarios tienen que llenar la información y enviarla al servidor.  
@@ -120,27 +120,27 @@ Cuando queremos recibir más que una línea de texto, utilizamos la etiqueta `<t
 Vamos a revisarlo en el navegador!  
 Los usuarios pueden escribir varias líneas o párrafos si pulsan enter en la entrada.  
   
-## Choosing Between a Set of Options
-There are 3 types of form fields which let users choose between a set of options.  
+## Elegir entre Opciónes
+Hay 3 tipos de formularios en que los usuarios pueden elegir opciónes.  
 1. Select (dropdown)  
 <img src="img/select_example.png" alt="select example" width="50%">
   
-The selectbox is useful when 
-* users already know what they are going to select
-* there are so many options that might cover a lot of space  
+El selectbox es útil cuando 
+* los usuarios ya saben que van a elegir
+* hay muchas opciónes y es difícil mostrarlas todas en una pantalla  
 2. Radio  
 <img src="img/radio_example.png" alt="radio example" width="80%">
   
-The radio field is useful when 
-* it is an important decison
-* there are few options and the screen can afford it  
+El radio es útil cuandon 
+* es una decisión importante(tienen que ver todas las opciónes)
+* solo hay pocas opciónes y se puede mostrarlas todas en una pantalla 
 3. Checkbox  
 <img src="img/checkbox_example.png" alt="checkbox example" width="80%">
   
-The checkbox field is useful when you want to let the user select 2 or more fields simultaneously.  
+El checkbox es útil cuando quieren que los usuarios elijan dos o más opciónes simultáneamente.  
 
 ### Select Field
-We use the `<select>` tag to wrap the options and the `<option>` tag to indicate each option.  
+Utilizamos la etiqueta `<select>` para envolver la etiqueta `<option>` que significa cada opción.  
 ```html
 <select>
   <option>Red</option>
@@ -148,8 +148,8 @@ We use the `<select>` tag to wrap the options and the `<option>` tag to indicate
   <option>Blue</option>
 </select>
 ```
-We need to give each option a `value` attribute which contains the actual data we want to pass along the server (as apposed to the content the user sees).  
-Let's say in this case, we need to send the data of the choice in the form of `colorRed` for the Red option, `colorGreen` for the Green option, and so on.  
+Necesitamos usar el atributo `value` en cada opción para que contenga el dato verdadero para transmitirlo al servidor.
+En este caso, necesitamos enviar el dato en la forma de `colorRed` para la opción Red, `colorGreen` para la opción Green y demás.  
 ```html
 <select>
   <option value="colorRed">Red</option>
@@ -158,12 +158,12 @@ Let's say in this case, we need to send the data of the choice in the form of `c
 </select>
 ```
   
-Now let's add a `name` attribute to the `<select>` tag, through which the back end developer can access the tag.  
+Ahora, vamos a agregar el atributo `name` a la etiqueta `<select>`, para que el desarrollador de back end pueda acceder a la etiqueta.  
 ```html
 <select name="favoriteColor">
 ```
   
-Let's add a label for this set of options and associate the label and the options by using the `for` and `id` attribute as we learned above.
+Vamos a agregar la etiqueata para el grupo de opciónes y conectar la etiqueta con las opciónes usando el atributo `for` y el atributo `id` que hemos aprendido.
 ```html
 <label for="favoriteColor">What is your favorite color?</label>
 <select id="favoriteColor" name="favoriteColor">
@@ -174,27 +174,27 @@ Let's add a label for this set of options and associate the label and the option
 ```
   
 ### Radio Field
-By typing the code below, you will be able to see a single radio button on your browser. 
+Con el código abajo, pueden ver un botón de radio en el navegador. 
 ```html
 <input type="radio">
 ```
-Let's add labels.  
+Vamos a agregar las etiquetas.  
 ```html
   <input type="radio" id="fish"><label for="fish">Fish</label>
   <input type="radio" id="vegetables"><label for="vegetables">Vegetables</label>
   <input type="radio" id="salad"><label for="salad">Salad</label>
 ```
   
-By adding the same name to each `<input>` elements, the browser will know that the three options are **associated** and that the user should be able to **select only one** of the three.  
-Also, just like when using select fields, we need to indicate the actual data to be sent to the server using the `value` attribute. 
+Si ponemos el mismo nombre a cada elemento `<input>`, el navegador sabrá que las tres opciónes son **relacionadas** y que los usuarios tiene que elegir **solo una opción** entre las tres.  
+También, necesitamos indicar el dato verdadero para enviar al servidor usando el atributo `value`. 
 ```html
   <input type="radio" id="fish" name="favoriteMenu" value="menu1"><label for="fish">Fish</label>
   <input type="radio" id="vegetables" name="favoriteMenu" value="menu2"><label for="vegetables">Vegetables</label>
   <input type="radio" id="salad" name="favoriteMenu" value="menu3"><label for="salad">Salad</label>
 ```
   
-Now let's add the question for these set of fields.  
-We use the `<legend>` tag to indicate the question of the choices and the `<fieldset>` tag to wrap up the question and the choices together.  
+Ahora vamos a agregar las preguntas para los grupos de opciónes.  
+Utilizamos la etiqueta `<legend>` para escribir la pregunta y la etiqueta `<fieldset>` para envolver la pregunta y las opciónes.  
 ```html
 <fieldset>
   <legend>Which menu do you prefer? (choose one)</legend>
@@ -205,8 +205,8 @@ We use the `<legend>` tag to indicate the question of the choices and the `<fiel
 ```
   
 ### Checkbox Field
-The checkbox field goes almost exactly the same way as the radio field.  
-We use the `radio` type input instead.  
+El checkbox field es casi igual con el radio field.  
+Solo utilizamos `checkbox` en vez de `radio`.  
 ```html
 <fieldset>
   <legend>Why do you like HTML? (check all that apply)</legend>
