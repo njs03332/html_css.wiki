@@ -45,7 +45,7 @@ Copien y peguen el siguiente código a su archivo de `index.html`.
 </html>
 ```
 Vamos a mostrarlo en el navegador.  
-Podemos utilizar el elemento estructural semántico para añadir significado a los pedazos de la página.  
+Podemos utilizar el elemento estructural semántico para añadir significado a los segmentos de la página.  
 ### Etiqueta `<article>` 
 La etiqueta `<article>` es para un contenido que es independiente.  
 En el código que tenemos, se muestran dos artículos, y cada uno tiene título, fecha, texto y el número de comentarios y likes al final del artículo (_metadata_).  
@@ -217,15 +217,15 @@ Ahora, vamos a crear la barra de navegación usando la etiqueta `<nav>` en el to
   </nav>
 </header>
 ```
-Let's add the same code to `about.html` and `memo.html`!  
-Now we can freely navigate through pages.
+Vamos a agregar el mismo código al `about.html` y al `memo.html`!  
+Ahora podemos navegar entre las páginas!
 
 ## Elmento `<div>` y Elemento `<span>`
 _Los elementos estructurales no semánticos(Non-semantic structural elements)_ son elementos estructurales que no tienen significados pero se usan para organizar las páginas.  
 
 ### Elemento `<div>` 
 Uno de ellos es el elemento `<div>`.  
-El elemento `<div>` es elemento de nivel *block* y se usa para dividir la página en segmentos. A diferencia de `<header>`, `<footer>`, o `<article>`, la etiqueta `<div>` no tiene ningún significado pero solo divide las partes de la página.  
+El elemento `<div>` es *block element* y se usa para dividir la página en segmentos. A diferencia de `<header>`, `<footer>`, o `<article>`, la etiqueta `<div>` no tiene ningún significado pero solo divide las partes de la página.  
 Cuando no hay un elemento estructural semántico para dividir la página en secciones, podemos utilizar el elemento `<div>`.
   
 Vamos a ver la página `index.html`. Dónde podemos añadir la etiqueta `<div>`?  
@@ -271,7 +271,7 @@ Si cada artículo tiene el mismo valor en el atributo `class`, podemos añadir e
 
 ### Elemento `<span>` 
 El `<div>` es la versión no semántica del elemento semántico de **block level** como `<header>`, `<footer>`, y `<article>`.  
-El `<span>` es la versión no semántica del elemento de **in-line** como `<strong>` y `<em>`.  
+El `<span>` es la versión no semántica de **in-line element** como `<strong>` y `<em>`.  
 Mientras `<strong>` y `<em>` agrega el significado que el contenido es importante, la etiqueta `<span>` _no tiene_ ningún significado.  
 Como la etiqueta `<div>`, podemos usar la etiqueta `<span>` con el atributo `class` para añadir estilo al contenido en la manera coherente. 
   
