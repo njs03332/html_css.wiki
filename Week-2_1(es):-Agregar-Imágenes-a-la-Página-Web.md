@@ -50,7 +50,7 @@ Añadan los atributos de `width` y `height` en el elemento de `<img>` como se mu
 Mucho mejor!  
 Los atributos de `width` y `height` tiene sus valores en _píxel_.  
 Asegurense de que es en la mayoría de los navegadores, es recomendable tener ancho **menos que 800 píxeles**.  
-Pueden chequear el radio de ancho y altura de la imagen y cambiar el tamaño de la imagen.  
+Pueden chequear el ratio de ancho y altura de la imagen y cambiar el tamaño de la imagen.  
   
 Alternativamente, pueden indicar el ancho y la altura de la imagen usando %.
 ```html
@@ -77,7 +77,7 @@ Es porque el elemento `<img>` es el _elemento inline_.
 ![block vs inline](img/block_inline.png)  
 Headings(Cabezas), `<p>`, `<ul>`, `<ol>` son _elementos block_,  
 mientras `<a>`, `<img>`, `<strong>`, `<em>` son _elementos inline_.  
-Por eso necesitamos utilizar `<br>` para cambiar las líneas cuando usamos elementos inline elements, mientras elementos block contienen cambio de líneas con ellos.  
+Por eso necesitamos utilizar `<br>` para cambiar las líneas cuando usamos elementos inline, mientras elementos block contienen cambio de líneas con ellos.  
   
 Usando la etiqueta `<p>`, podemos poner el texto debajo de la imagen.
 ```html
@@ -109,6 +109,6 @@ La ruta sería `../images/logo.jpg`.
 * Las imágenes no son parte de la página mientras sí son parte de Word o Powerpoint.
 Recuerdan que HTML significa Hyper**Text** Markup Language?  
 HTML consiste en puro texto.  
-El navegador tiene que obtener la imagen desde algún lado cuando encuentra la etiqueta `<img>` tag.  
+El navegador tiene que obtener la imagen desde algún lado cuando encuentra la etiqueta `<img>`.  
   
 * Si hacemos nesting la etiqueta `<img>` dentro de la etiqueta`<a>`, pueden convertir la imagen a un enlace a otra página!
