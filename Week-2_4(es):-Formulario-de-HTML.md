@@ -118,7 +118,7 @@ Cuando queremos recibir más que una línea de texto, utilizamos la etiqueta `<t
 <textarea id="yourMessage" name="yourMessage">Thank you.</textarea>
 ```
 Vamos a revisarlo en el navegador!  
-Los usuarios pueden escribir varias líneas o párrafos si pulsan enter en la entrada.  
+Los usuarios pueden escribir varias líneas o párrafos si pulsan la tecla ENTER en la entrada.  
   
 ## Elegir entre Opciónes
 Hay 3 tipos de formularios en que los usuarios pueden elegir opciónes.  
@@ -163,7 +163,7 @@ Ahora, vamos a agregar el atributo `name` a la etiqueta `<select>`, para que el 
 <select name="favoriteColor">
 ```
   
-Vamos a agregar la etiqueata para el grupo de opciónes y conectar la etiqueta con las opciónes usando el atributo `for` y el atributo `id` que hemos aprendido.
+Vamos a conectar la etiqueta con las opciónes usando el atributo `for` y el atributo `id` que hemos aprendido.
 ```html
 <label for="favoriteColor">What is your favorite color?</label>
 <select id="favoriteColor" name="favoriteColor">
@@ -185,7 +185,7 @@ Vamos a agregar las etiquetas.
   <input type="radio" id="salad"><label for="salad">Salad</label>
 ```
   
-Si ponemos el mismo nombre a cada elemento `<input>`, el navegador sabrá que las tres opciones están **relacionadas** y que los usuarios tiene que elegir **solo una opción** entre las tres.  
+Si ponemos el mismo valor en el atributo "name" en cada elemento `<input>`, el navegador sabrá que las tres opciones están **relacionadas** y que los usuarios tiene que elegir **solo una opción** entre las tres.  
 También, necesitamos indicar el dato verdadero para enviar al servidor usando el atributo `value`. 
 ```html
   <input type="radio" id="fish" name="favoriteMenu" value="menu1"><label for="fish">Fish</label>
