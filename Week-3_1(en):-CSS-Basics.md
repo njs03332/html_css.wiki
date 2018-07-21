@@ -31,3 +31,11 @@ By using this `<link>` tag, we can import the code inside `blog.css` and apply i
 You can add the same code to both `about.html` and `memo.html`.  
 In the `blog.css` file, write `h1 { color: red; }` and check the browser again.  
 Note that a `.css` file is a pure CSS file, so we do not use any HTML code inside the file.  
+  
+## CSS Rule Structure
+![css rule structure](img/css_rule.jpg)  
+This is how a typical CSS rule looks like.  
+* Selector: which part we are going to apply the style to
+* Declaration Block: within the `{}`, specify how we want to style the part we selected
+* Declaration: consisted of property and its value in the form of `property: value;`
+* We can have as many declarations inside a rule as we like.
