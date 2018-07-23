@@ -149,3 +149,18 @@ p {
 ```
 Although both of these rules define what a `p` element should look like, in our browser, we can check that the second style is applied instead of the first one in our first article.  
 
+## Multiple Selectors
+By using a comma, we can add CSS styles to multiple CSS selectors all at once.  
+For instance, let's change the `.corp-name` rule like below.  
+```css
+.corp-name {
+  color: darkgreen;
+}
+```
+We can notice that the `.darkgreen` rule has the same declaration block as the `.corp-name` rule.  
+To keep the code concise, we can apply the same style to both like below.  
+```css
+.corp-name, .darkgreen {
+  color: darkgreen
+}
+```
