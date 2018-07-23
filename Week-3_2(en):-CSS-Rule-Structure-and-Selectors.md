@@ -103,4 +103,38 @@ Now you can see the corporation name in red, which means the class selector is m
 > **Note**: A best practice is to style elements while using the **lowest degree of specificity**, so that if an element needs a new style, it is easy to override using a more specific selector.  
 To make styles easy to edit, style with a tag selector if possible. If not, add a class selector. If that is not specific enough, then consider using an ID selector.  
   
-## Chaining Selectors
+## Using more than one selector
+### Chaining Selectors
+We can require an HTML element to have two or more CSS selectors at the same time when writing CSS rules.  
+Let's add the following `class` attribute to `<p>` elements which contain the date of each article, and `<footer>` elements which contain the number of comments and likes.  
+```html
+class="highlight"
+```
+Then let's add the following rule to our CSS file.
+```css
+p.highlight {
+  background: yellow;
+}
+```
+You will notice that the style has been applied to only the `<p>` elements with the `highlight` class.  
+We can combine multiple selectors(_chain_ selectors) like above.  
+  
+### Nested Elements
+We can also select elements that are nested within other elements.  
+For example, let's add a class to our first `<article>` tag.  
+```html
+<article class="first-article">
+```
+Then let's add the following rule to our CSS file.  
+```css
+.first-article p {
+  color: darkblue;
+}
+```
+You can see that only the `<p>` element nested inside the element that has `first-article` as its `class` attribute is affected by the style.  
+We can select nested `<p>` elements by adding `p` to the selector, separated by a space, resulting in `.first-article p`.  
+  
+Selecting elements in this way can make our selectors even more specific by making sure they appear in the context we expect.  
+  
+### Chaining and Specificity
+Adding more than one tag, class, or ID to a CSS selector **increases** the specificity of the CSS selector.  
