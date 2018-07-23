@@ -12,8 +12,7 @@ This is how a typical CSS rule looks like.
 ## Different Types of Selectors
 CSS can select HTML elements by tag, class, or ID.  
 Let's learn about each of them.
-**1. Tag Selector**  
-  
+### 1. Tag Selector  
 As we did earlier, we can use a tag name as a selector to apply the style to all the elements of that name on our page.  
 We already have a rule for the `<h1>` tag. Let's modify the rule and add another one for the `<p>` tag.  
 ```css
@@ -30,8 +29,7 @@ p {
 ```
 You will see that the rule is applied to every `<p>` element.  
   
-**2. Class Selector**  
-  
+### 2. Class Selector
 CSS is not limited to selecting elements by tag name.  
 HTML elements can have more than just a tag name. They can also have attributes!  
 One common element is the `class` attribute, which we used last time.  
@@ -64,8 +62,7 @@ Then, we can include both of these classes to a single element.
 Like this, we can add multiple classes to an element's `class` attribute by separating them with a space.  
 This prevents us from writing a custom class for every style combination needed, and enables us to mix and match CSS classes to create many unique styles.  
   
-**3. ID Selector**  
-  
+### 3. ID Selector
 We can style a specific element uniquely(_regardless of classes applied to the element_) by using an `id` attribute.  
 While classes are meant to be reused over many elements, an ID is meant to style only one element.  
 Let's add an `id` attribute to our `<p>` tag in the `<footer>`. 
