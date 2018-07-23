@@ -138,3 +138,17 @@ Selecting elements in this way can make our selectors even more specific by maki
   
 ### Chaining and Specificity
 Adding more than one tag, class, or ID to a CSS selector **increases** the specificity of the CSS selector.  
+For example, we have both of the following rules in our CSS file.  
+```css
+p {
+  font-size: 20px;
+  font-family: Arial;
+  color: grey;
+}
+
+.first-article p {
+  color: darkblue;
+}
+```
+Although both of these rules define what a `p` element should look like, in our browser, we can check that the second style is applied instead of the first one in our first article.  
+
