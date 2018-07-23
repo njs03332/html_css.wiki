@@ -1,29 +1,29 @@
-# Adding CSS to HTML
-> We learned in our first class that CSS is used for styling purposes as opposed to HTML, which defines the structure of our web page. Let's learn how to use CSS to add style to our page!  
+# Agregar CSS a HTML
+> En la primera clase, ya aprendimos que CSS se usa para agregar estilos mientras HTML construye la estructura de página web. Vamos a aprender como podemos utilizar CSS para una página más decorada!  
   
-Before starting, let's make a directory in your computer (or in your USB if you have one) named `date-your name`.  
-Then click the below files to copy them.    
-Make sure you save them in the directory you have just created.  
+Antes de empezar, vamos a crear una carpeta en el escritorio (or en sus llaves si las tienen) nombrada `fecha-su nombre`.  
+Y hagan clic abajo para copiar los archivos en la carpeta que hemos creado.      
 [index.html](3rd_week/index.html)  
 [about.html](3rd_week/about.html)  
 [memo.html](3rd_week/memo.html)  
 [seoul image](3rd_week/img/seoul.jpg)  
-Create a directory named `img` in your `date-your name` directory and move `seoul.jpg` into `img`. (Ctrl + X, Ctrl + V)  
+Ahora, vamos a crear otra carpeta nombrada `img` en su carpeta de `fecha-su nombre` y vamos a desplazar el archivo de 
+ `seoul.jpg` a la carpeta `img`. (Ctrl + X, Ctrl + V)  
   
-## Inline Styles
-Try adding the following attribute in the first `h1` tag in `index.html`.  
+## Estilo Inline(Inline Styles)
+Vamos a añadir el siguiente atributo en el primer tag de `h1` en el archivo `index.html`.  
 ```html
 style="color: red;"
 ```
-Inline styles are a quick way of directly styling an HTML element.  
-If you want to add more than one style with inline styles, simply keep adding to the style attribute.  
+Estilo inline es una manera rápido y simple para añadir estilo a los elementos de HTML.  
+Si quieren agregar más que un estilo, pueden escribir más atributos como se muestra abajo.  
 ```html
 style="color: red; font-size: 20px;"
 ```  
   
-### The `<style>` tag
-HTML allows you to write CSS code in its own dedicated section with the `<style>` element.  
-Try adding the following code inside the `<head>` element in `index.html`.  
+### El tag `<style>`
+Si utilizan el elemento `<style>`, pueden escribir el código de CSS en las secciones designadas en HTML.  
+Vamos a agregar el siguiente código dentro del elemento `<head>` en el archivo `index.html`.  
 ```html
 <style>
   h1 {
@@ -32,28 +32,28 @@ Try adding the following code inside the `<head>` element in `index.html`.
   }
 </style>
 ```
-On the browser, you will notice that your style has been applied.  
-This is a useful way to apply and maintain styles to multiple elements at once.  
-Unlike inline styling, you can specify which elements to apply the styling to.  
+En el navegador, podemos ver el estilo ya está aplicado.  
+Es una manera útil para aplicar y mantener estilos a varios elementos de una vez.  
+Pueden especificar a cual elemento quieren aplicar el estilo mientras estilo inline no puede hacer lo mismo.  
   
-## Using a `.css` file
-However, as our CSS code gets more complex, it is better to make a separate CSS file.  
-Let's make a directory named `stylesheets` in your directory and create a text file named `blog.css`.  
-Now let's erase the `<style>` element and type in the following code instead.
+## Utilizar el archivo `.css`
+Pero, si el código de CSS se vuelve más complicado, es mejor separar el archivo de CSS.  
+Vamos a crear una nueva carpeta nombrada `stylesheets` dentro de la carpeta de su nombre y vamos a crear un archivo de texto nombrado `blog.css` en la nueva carpeta.  
+Ahora, vamos a borrar el elemento `<style>` y vamos a escribir el siguiente código.
 ```html
 <link rel="stylesheet" href="stylesheets/blog.css" type="text/css">
 ```
-The `<link>` element is an empty element with the following attributes:
-1. `href`: the value of this attribute must be the path to the CSS file.
-2. `type`: this attribute describes the type of the document you are linking to.
-3. `rel`: this attribute describes the relationship between the HTML file and the CSS file.  
+El elemento `<link>` es un elemento vacío(empty element) con las siguientes características:
+1. `href`: el valor del atributo debe ser la ruta al archivo de CSS.
+2. `type`: explica el tipo de documento a que están vinculando
+3. `rel`: muestra la relación entre el archivo de HTML y el archivo de CSS.  
   
-By using this `<link>` tag, we can import the code inside `blog.css` and apply it to our `index.html` page.  
-You can add the same code to both `about.html` and `memo.html`.  
-In the `blog.css` file, write the CSS code we had written inside the `<style>` element and check the browser again.  
-It is a good practice to make a separate `.css` file because  
-* we can avoid mixing HTML and CSS code
-* we can write all the CSS code needed to style a page without sacrificing the readability and maintainability of our HTML file
-* we can add style to multiple pages in a flexible way  
-Note that a `.css` file is a pure CSS file, so we do not use any HTML code inside the file.  
+Si usan el tag `<link>` , pueden introducir el código que está dentro de `blog.css` y aplicarlo a la página de  `index.html`.  
+También pueden aplicar el mismo código a `about.html` y `memo.html`.  
+En el archivo `blog.css`, escriban el código de CSS que han escrito dentro del elemento `<style>` y revisen el navegador de nuevo. 
+Es muy recomendable separar el archivo de .css` porque  
+* Podemos evitar mezclar códigos de HTML y códigos de CSS.
+* Podemos escribir todos los códigos de CSS para añadir estilos a la página sin perder la legibilidad y el manejo del archivo de HTML.
+* Podemos añadir el estilo a varias páginas en la manera flexible
+OJO: El archivo de `.css` es el código puro de CSS y no podemos utilizar código de HTML dentro del archivo.  
   
