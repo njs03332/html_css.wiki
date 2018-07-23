@@ -12,7 +12,7 @@ This is how a typical CSS rule looks like.
 ## Different Types of Selectors
 CSS can select HTML elements by tag, class, or ID.  
 Let's learn about each of them.
-1. Tag Selector  
+**1. Tag Selector**  
   
 As we did earlier, we can use a tag name as a selector to apply the style to all the elements of that name on our page.  
 We already have a rule for the `<h1>` tag. Let's modify the rule and add another one for the `<p>` tag.  
@@ -30,7 +30,7 @@ p {
 ```
 You will see that the rule is applied to every `<p>` element.  
   
-2. Class Selector  
+**2. Class Selector**  
   
 CSS is not limited to selecting elements by tag name.  
 HTML elements can have more than just a tag name. They can also have attributes!  
@@ -64,7 +64,7 @@ Then, we can include both of these classes to a single element.
 Like this, we can add multiple classes to an element's `class` attribute by separating them with a space.  
 This prevents us from writing a custom class for every style combination needed, and enables us to mix and match CSS classes to create many unique styles.  
   
-3. ID Selector  
+**3. ID Selector**  
   
 We can style a specific element uniquely(_regardless of classes applied to the element_) by using an `id` attribute.  
 While classes are meant to be reused over many elements, an ID is meant to style only one element.  
@@ -100,7 +100,7 @@ This is because the browser selects the more specific rule, which is the rule sp
 Let's try erasing the `id` attribute of the `<p>` tag temporarily.  
 Now you can see the corporation name in red, which means the class selector is more specific than the tag selector.  
   
-A best practice is to style elements while using the **lowest degree of specificity**, so that if an element needs a new style, it is easy to override using a more specific selector.  
+> **Note**: A best practice is to style elements while using the **lowest degree of specificity**, so that if an element needs a new style, it is easy to override using a more specific selector.  
 To make styles easy to edit, style with a tag selector if possible. If not, add a class selector. If that is not specific enough, then consider using an ID selector.  
   
 ## Chaining Selectors
