@@ -66,3 +66,41 @@ This prevents us from writing a custom class for every style combination needed,
   
 3. ID Selector  
   
+We can style a specific element uniquely(_regardless of classes applied to the element_) by using an `id` attribute.  
+While classes are meant to be reused over many elements, an ID is meant to style only one element.  
+Let's add an `id` attribute to our `<p>` tag in the `<footer>`. 
+```html
+<p id="corp-name">&copy; YURI Corp. </p>
+```
+Then let's add the following rule to our `.css` file.
+```css
+#corp-name {
+  font-family: cursive;
+  color: rebeccapurple;
+}
+```
+To select an element by its `id` attribute, we need to prepend the `id` name with a hashtag.  
+  
+## Specificity
+Specificity is the order by which the browser decides which CSS styles will be displayed when 2 or more styles are competing with one another.  
+**IDs are more specific than classes, and classes are more specific than tags.**  
+For example, let's add a `class` attribute to our corporation name like below.  
+```html
+<p id="corp-name" class="corp-name">
+```
+Then let's try adding `color: grey;` to `p` rule.  
+Also, let's add the following rule.
+```css
+.corp-name {
+  color: red;
+}
+```
+You will notice that the corporation name has not changed to grey nor red.  
+This is because the browser selects the more specific rule, which is the rule specified by the ID selector in this case.  
+Let's try erasing the `id` attribute of the `<p>` tag temporarily.  
+Now you can see the corporation name in red, which means the class selector is more specific than the tag selector.  
+  
+A best practice is to style elements while using the **lowest degree of specificity**, so that if an element needs a new style, it is easy to override using a more specific selector.  
+To make styles easy to edit, style with a tag selector if possible. If not, add a class selector. If that is not specific enough, then consider using an ID selector.  
+  
+## Chaining Selectors
