@@ -15,7 +15,7 @@ Let's learn about each of them.
 1. Tag Selector
 As we did earlier, we can use a tag name as a selector to apply the style to all the elements of that name on our page.  
 We already have a rule for the `<h1>` tag. Let's modify the rule and add another one for the `<p>` tag.  
-```html
+```css
 h1 {
   color: red;
   font-size: 30px;
@@ -44,6 +44,22 @@ Let's add the following code to our `blog.css` file.
 To select an HTML element by its class, a period must come in front of the class name.  
   
 It is possible to add more than one class name to an HTML element's `class` attribute.  
-For example, let's say we want to make the title of our article green and bold.  
+For example, let's say we want to make the title of our article darkgreen and bold.  
 We can add two rules like below.  
+```css
+.darkgreen {
+  color: darkgreen;
+}
+
+.bold {
+  font-weight: bold;
+}
 ```
+Then, we can include both of these classes to a single element.  
+```html
+<h2 class="darkgreen bold">...</h2>
+```
+Like this, we can add multiple classes to an element's `class` attribute by separating them with a space.  
+This prevents us from writing a custom class for every style combination needed, and enables us to mix and match CSS classes to create many unique styles.  
+  
+3. ID Selector
