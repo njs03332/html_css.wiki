@@ -11,16 +11,32 @@ Make sure you save them in the directory you have just created.
 After downloading them, create a directory named `img` in your `date-your name` directory and move `seoul.jpg` into `img`. (Ctrl + X, Ctrl + V)  
   
 ## Adding CSS to HTML
-Try adding the following code inside the `<head>` element in `index.html`.
+### Inline Styles
+Try adding the following attribute in the first `h1` tag in `index.html`.  
+```html
+style="color: red;"
+```
+Inline styles are a quick way of directly styling an HTML element.  
+If you want to add more than one style with inline styles, simply keep adding to the style attribute.  
+```html
+style="color: red; font-size: 20px;"
+```  
+  
+### The `<style>` tag
+HTML allows you to write CSS code in its own dedicated section with the `<style>` element.  
+Try adding the following code inside the `<head>` element in `index.html`.  
 ```html
 <style>
   h1 {
     color: red;
+    font-size: 20px;
   }
 </style>
 ```
 On the browser, you will notice that your style has been applied.  
-Putting in the CSS code inside the `<style>` element is the simplest way to add style to your page.  
+This is a more flexible way to apply and maintain styles to multiple elements at once.  
+Unlike inline styling, you can specify which elements to apply the styling to.  
+### Using a `.css` file
 However, to add style to all of our pages in a flexible way, it is better to make a separate CSS file.  
 Let's make a directory named `stylesheets` in your directory and create a text file named `blog.css`.  
 Now let's erase the `<style>` element and type in the following code instead.
@@ -35,7 +51,14 @@ Note that a `.css` file is a pure CSS file, so we do not use any HTML code insid
 ## CSS Rule Structure
 ![css rule structure](img/css_rule.jpg)  
 This is how a typical CSS rule looks like.  
-* Selector: which part we are going to apply the style to
+* Selector: indicates the part we are going to apply the style to
 * Declaration Block: within the `{}`, specify how we want to style the part we selected
 * Declaration: consisted of property and its value in the form of `property: value;`
 * We can have as many declarations inside a rule as we like.
+  
+### Different Types of Selectors
+1. Type Selector
+: targets every element of that type on the page.  
+ex) p { color: green; }
+2. Descendant Selector
+: targets 
