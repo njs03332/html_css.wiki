@@ -6,6 +6,7 @@ If you press the `F12` button on your blog page, you will see the developer tool
 ![developer tools](img/developer_tools.png)
 On the left panel, you can see the bird's eye view of your HTML structure.  
 You can hover over the panel with your mouse, and they will outline the element that you are hovering over on the browser.  
+  
 ![mouse hovering](img/dt_mouse_hover.png)
 If you click the icon specified on the above image, you can hover over the elements on the browser and see the according HTML code of that element on the left panel.  
   
