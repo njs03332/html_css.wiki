@@ -2,13 +2,13 @@
 > El navegador les permite examinar los elementos en la página web a través de _la herramienta de desarrollador(developer tools)_. Vamos a aprender cómo podemos aprovecharla!  
   
 ## 
-Si pulsan el botón de `F12` en la página, pueden ver la herramienta de desarrollador.  
+Si pulsan el botón `F12` en una página, pueden ver la herramienta de desarrollador.  
 ![developer tools](img/developer_tools.png)
 En el panel izquierda, pueden ver la estructura total de HTML.  
 Pueden revisar el panel con el ratón y se indican los elementos que les interesan en el navegador.  
   
 ![mouse hovering](img/dt_mouse_hover.png)
-Si hacen clic en el ícono especificado en la imagen arriba, pueden ver el código de HTML en el panel izquierda.  
+Si hacen clic en el ícono marcado en la imagen arriba, pueden ver el código de HTML en el panel izquierda.  
   
 En el panel derecho, el código de CSS está mostrado.  
 ![right panel features](img/dt_right_panel.png)
@@ -19,7 +19,7 @@ Es un cambio temporal por eso si actualizan la página se desaparece el cambio.
   
 En resumen, es útil usar la herramienta de desarrollador porque:
 1. **Podemos averiguar de dónde vienen las propiedades**  
-Pueden ver de cuáles reglas vienen las propiedades de los elementos en el panel derecha. 
+Pueden ver de cuáles reglas vienen las propiedades de los elementos en el panel derecho. 
 Si una página web es más complicada, es importante averiguar de dónde viene una propiedad.  
 2. **Podemos experimentar o hacer troubleshooting**  
 Podemos utilizar la herramienta de desarrollador para agregar o cambiar cosas.
