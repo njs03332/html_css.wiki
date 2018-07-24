@@ -28,7 +28,7 @@ Let's set the `width` and `height` of the `.article-body` class like below.
 The `background-color` property is added to check the size of the box.  
 On the browser, you will notice that the height and width have each been set to 650 and 700 _pixels_.  
 Pixels allow you to set the exact size of an element's box.  
-When the width and height of an element are set in pixels, it will be the same size on all devices. (Some elements that are sized according to the size of the laptop screen might overflow a mobile screen.)
+> **Note:** When the width and height of an element are set in pixels, it will be the same size on all devices. (Some elements that are sized according to the size of the laptop screen might overflow a mobile screen.)
   
 ## Border
 Borders are used to draw a line that surrounds an element.  
