@@ -1,23 +1,23 @@
-# The Box Model
-> The _box model_ is an important concept to understand how elements are positioned and displayed on a website. Let's learn about the box model!  
-## The Concept of Box Model
-The main concept of the box model is that **all elements on a web page are interpreted by the browser as living inside of a box**.  
-Essentially, a web page is a collection of boxes.  
-The box model includes the content area's size(_width_ and _height_) and the element's _padding_, _border_, and _margin_.
+# Modelo de Caja(The Box Model)
+> El _box model_ es un concepto muy importante para entender como los elementos están situados y demostrados en la página web. Vamos a aprender sobre el box model!  
+## El Concepto de Box Model
+El concepto principal de box model es que **todos los elementos en una página web puede interpreterse por un navegador como una vida dentro de una caja**.  
+Básicamente, una página web es una colección de las cajas.  
+El box model incluye el tamaño(_width_ and _height_), _padding_, _border_, y _margin_.
 ![box model](img/box_model.png)
-The above image is a visual representation of the box model.  
-Each of the properties specify the following:
-1. **Width and Height**: width and height of the content area
-2. **Padding**: amount of space between the content area and the border
-3. **Border**: thickness and style of the border surrounding the content area and padding
-4. **Margin**: amount of space between the border and the outside edge of the element
+La imagen arriba es una representación visual del box model.  
+Cada propiedad indica el siguiente:
+1. **Width and Height**: ancho y altura del área del contenido
+2. **Padding**: espacio entre el área del contenido y el borde
+3. **Border**: el espesor y el estilo del borde que envuelve el área del contenido y padding
+4. **Margin**: espacio entre el border y el borde fuera del elemento
   
-## Height and Width
-The content of an element has 2 dimensions: height and width.  
-By default, the dimensions of an HTML box are set to hold the raw contents of the box.  
-The CSS `height` and `width` properties can be used to modify these default dimensions.  
+## Height y Width
+El contenido de un elemento tiene dos dimensiones: altura y ancho. 
+Por defecto, las dimensiones de un box de HTML envuelve los contenidos crudos del box. 
+Las propiedades `height` y `width` se pueden usar para modificar las dimensiones.  
   
-Let's set the `width` and `height` of the `.article-body` class like below.  
+Vamos a poner `width` y `height` de la clase `.article-body` como se muestra abajo.  
 ```css
 .article-body {
   background-color: orange;
@@ -25,71 +25,71 @@ Let's set the `width` and `height` of the `.article-body` class like below.
   width: 700px;
 }
 ```
-The `background-color` property is added to check the size of the box.  
-On the browser, you will notice that the height and width have each been set to 650 and 700 _pixels_.  
-Pixels allow you to set the exact size of an element's box.  
-> **Note:** When the width and height of an element are set in pixels, it will be the same size on all devices. (Some elements that are sized according to the size of the laptop screen might overflow a mobile screen.)
+La propiedad `background-color` está agregada para revisar el tamaño del box.  
+En el navegador, podemos ver que la altura y el ancho son 650 píxeles y 700 píxeles respectivamente.  
+Usamos píxeles para decidir el tamaño exacto del box de un elemento.  
+> **Nota:** Cuando el ancho y la altura de un elemento están en píxeles, en todos los aparatos el box será el mismo tamaño. (Algunos elementos con el tamaño adecuado para la pantalla de computador portátil se demarraría en la pantalla de un celular.)
   
 ## Border
-Borders are used to draw a line that surrounds an element.  
-Borders can be specified with the following three properties:
-1. `width`: thickness of border (pixels **or** `thin` / `medium` / `thick`)
-2. `style`: design of the border (includes `none`, `dotted`, `solid`)
-[See all border styles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#Values)
-3. `color`: color of border (using [built-in color keywords](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#colors_table), [RGB cubic-coordinate system](https://en.wikipedia.org/wiki/RGB_color_model#Geometric_representation), or [HSL cylindrical-coordinate system](https://en.wikipedia.org/wiki/HSL_and_HSV))
-Let's add the following declaration to our `.article-body` rule.
+Border se usa para dibujar la línea que envuelve un elemento.  
+Border puede ser específico con las siguientes propiedades:
+1. `width`: el espesor de border (en píxeles **o** `thin` / `medium` / `thick`)
+2. `style`: diseño de border (incluye `none`, `dotted`, `solid`)
+[Todos los estilos de border](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#Values)
+3. `color`: el color de border ([built-in color keywords](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#colors_table), [RGB cubic-coordinate system](https://en.wikipedia.org/wiki/RGB_color_model#Geometric_representation), o [HSL cylindrical-coordinate system](https://en.wikipedia.org/wiki/HSL_and_HSV))
+Vamos a agregar la siguiente declaración a la regla de `.article-body`.
 ```css
 border: 3px solid darkorchid;
 ```
-As you can see in the above code, all three properties are set in one line of code, separated by a space.  
-The default border is `medium none color`, where `color` is the current color of the element.  
-If at least one of the three properties are not set in the CSS file, the default value will be shown.  
+Como podemos ver en el código arriba, todas las tres propiedades están en una línea del código, separadas por un espacio. 
+Por defecto, la propiedad de border tiene el valor de `medium none color`, en el que el `color` el el color actual del elemento.  
+Si una o dos de las tres propiedades no están especificadas en el archivo de CSS, el valor por defecto va a mostrarse. 
   
-By setting the `border-radius` property, we can make the box look more like a rounded box, or even like a circle.  
-Try adding the following declaration to the `.article-body` rule.  
+Con la propiedad de`border-radius`, podemos crear un box con el borde redondeado o podemos crear un círculo.  
+Vamos a agregar la siguiente regla a `.article-body`.  
 ```css
 border-radius: 5px;
 ```
-This will turn all four corners of the border to a radius of 5 pixels. This means the corners will have the same curvature that a circle with radius 5 pixels has.  
-If you set the radius equal to the height of the box, or to 100%, you can create a border that is a perfect circle.  
+Los cuatro esquina del borde tienen radio de 5 píxeles. Eso significa que las esquinas tiene la misma curvatura de un círculo con el radio de 5 píxeles.  
+Si ponemos el valor de radio igual como la altura del box o como 100%, tendremos un círculo perfecto.  
   
 ## Padding
-Padding is the space between the content of a box and the orders of a box, just like the space between a picture and the frame surrounding it in the image below.  
+Padding es el espacio entre el contenido y el borde del box, como el espacio entre la pintura y el marco en la imagen abajo.  
 ![frame padding](img/frame_padding.png)
-Try adding the following declaration to the `.article-body` rule and check the difference on your browser.  
+Vamos a agregar la siguiente declaración a la regla de `.article-body` y vamos a revisar la diferencia en el navegador.  
 ```css
 padding: 10px;
 ```
-You can be more specific about the amount of padding on each side of a box's content using the following properties.  
+Pueden ser más específico en padding con las siguientes propiedades.  
 1. `padding-top`
 2. `padding-right`
 3. `padding-bottom`
 4. `padding-left`
   
-### Shortcuts for the `padding` property
-There is a more simple way to specify the padding of all four sides.  
-Instead of writing
+### Atajos para la propiedad `padding`
+Hay atajos para especificar cada lado de padding.  
+En vez de escribir
 ```css
 padding-top: 6px;
 padding-right: 11px;
 padding-bottom: 4px;
 padding-left: 9px;
 ```
-you can write it all at once like the following.
+Pueden escribirlo de una vez como pueden ver abajo.
 ```css
 padding: 6px 11px 4px 9px;
 ```
-Each of the values correspond to the amount of padding in a clockwise rotation.  
-When using this method, **you must specify a padding value for all 4 sides.**  
+Cada valor significa cada lado en el sentido de las agujas del reloj.  
+Cuando utilizan esa manera, **tienen que ponder valores para todos cuatro lados.**  
   
-If the top and bottom values are equal, and the left and right values are equal like below,
+Si los valores para top y bottom son iguales, y los valores de left y right son iguales como abajo,
 ```css
 padding-top: 5px;
 padding-right: 10px;
 padding-bottom: 5px;
 padding-left: 10px;
 ```
-you can use the following shortcut.  
+pueden utilizar el siguiente atajo.  
 ```css
 padding: 5px 10px;
 ```
