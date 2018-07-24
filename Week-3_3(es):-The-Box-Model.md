@@ -95,63 +95,63 @@ padding: 5px 10px;
 ```
   
 ## Margin
-Margin refers to the space directly outside of the box.  
-This property is used when you want different boxes to **have space between each other**.  
-Try adding the following declaration to your `.article-body` rule and check it on your browser.  
+Margin significa el espacio afuera del box.  
+Esta propiedad se usa cuando quieren que varios boxes **tengan espacio entre ellos**.  
+Vamos a agregar la siguiente declaración a la regla de `.article-body` y vamos a revisarlo en el navegador.  
 ```css
 margin: 20px;
 ```
-Just like the `padding` property, you can be specific about the amount of margin on each side of a box with the following properties: 
+Como la propiedad `padding`, pueden ser específicos sobre margin en cada lado del box con las siguientes propiedades: 
 1. `margin-top`
 2. `margin-right`
 3. `margin-bottom`
 4. `margin-left`  
   
-It is common to see margin values used for a specific side of an element.  
+Es común ver valores de margin usado para un lado específico de un elemento.  
   
-### Shortcuts for the `margin` property
-Just like the `padding` property, `margin` property has the same shortcuts.  
+### Atajos para la propiedad `margin` 
+Como la propiedad de `padding`, la propiedad de `margin` tiene el mismo atajo.  
 ```css
 margin: 6px 10px 5px 12px;
 ```
 ```css
 margin: 5px 10px;
 ```
-Both of the above codes are valid CSS codes.  
+Ambos códigos son válidos en CSS.
   
-## Margin Collapse
-One major difference between `padding` and `margin` is that top and bottom margins, also called vertical margins, _collapse_, while top and bottom padding does not.  
+## Derrumbamiento de Margin(Margin Collapse)
+Una diferencia entre `padding` y `margin` es que top margin y bottom margin, también se llaman vertical margins, _derrumban_, mientras top padding y bottom padding no.  
 ![margin collapse](img/margin_collapse.png)
-Horizontal margins (left and right) are always displayed and added together.  
-However, _vertical margins do not add._  
-The larger of the two adjacent vertical margins sets the distance between adjacent elements.  
+Horizontal margins (left y right) siempre se muestran y se añaden juntos.  
+Pero, _vertical margins no se añaden._  
+El valor más grande entre dos vertical margins va a ser la distancia entre elementos contiguos.  
   
 ## Overflow
-All of the components(width, height, padding, border, margin) add up to comprise an element's size.  
-But sometimes, these components result in an element that is **larger than the parent's containing area**.  
-To ensure that we can view all such elements, we can use the `overflow` property.  
-The `overflow` property controls what happens to content that overflows outside its box.  
-It can be set to one of the following:
-1. `hidden`: any content that overflows will be **hidden** from view
-2. `scroll`: a **scrollbar** will be added to the element's box so that the rest of the content can be viewed by scrolling
-3. `visible`: the overflow content will be displayed **outside** the containing element. (default)  
+Todos los componentes(width, height, padding, border, margin) constituyen el tamaño de un elemnto.  
+Pero a veces, estos componentes resulta en un elemento **más grande que el área designada**.  
+Para ver todos los elementos, utilizamos la propiedad de `overflow`.  
+La propiedad de `overflow` decide cómo muestra el contenido que rebalsa fuera del box.  
+Puede ser uno de los siguientes:
+1. `hidden`: el contenido que rebalsa estará **escondido** 
+2. `scroll`: un **scrollbar** va a agregarse al box para que el resto del contenido puedan aparecerse por scrolling
+3. `visible`: el contenido rebalsado estará mostrado **fuera** de contenido no rebalsado. (por defecto)  
   
-For example, if a `div`'s `overflow` property is set to `scroll`, all children of this `div` will display overflowing content with a scroll bar.  
-Try changing the `height` and adding a `overflow` property to the `.article-body` rule.  
+Por ejemplo, si la propiedad `overflow` de `div` es `scroll`, saldrá un scrollbar para mostrar el contenido rebalsado.  
+Vamos a cambiar `height` y añadir la propiedad `overflow` a la regla de `.article-body`.  
 ```css
 height: 300px;
 overflow: scroll;
 ```
   
 ## Visibility
-Elements can be hidden from view with the `visibility` property.  
-The visibility property can be set to one of the following values:
-1. `hidden`: hides an element
-2. `visible`: displays an element (default)  
+Los elementos pueden desaparecerse con la propiedad de `visibility`.  
+La propiedad de visibility puede tener los siguientes valores:
+1. `hidden`: oculta un elemento
+2. `visible`: muestra un elemento (por defecto)  
   
-Try adding the following declaration to the `.article-body` rule.  
+Vamos a agregar la siguiente declaración a la regla de `.article-body`.  
 ```css
 visibility: hidden;
 ```
-You will notice that the contents of the element is hidden but _there is still an empty space where the element is intended to be displayed._  
-(To completely remove the element from the web page, you should use `display: none;`)
+Pueden ver que el contenido del elemento está escondido _pero todavía existe un espacio vacío donde el elemento estaba antes._  
+(Para quitar el elemento completamente desde la página web, necesitamos utilizar `display: none;`)
