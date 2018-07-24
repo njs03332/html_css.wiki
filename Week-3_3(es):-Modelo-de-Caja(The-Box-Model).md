@@ -3,7 +3,7 @@
 ## El Concepto de Box Model
 El concepto principal de box model es que **todos los elementos en una página web puede interpreterse por un navegador como una vida dentro de una caja**.  
 Básicamente, una página web es una colección de las cajas.  
-El box model incluye el tamaño(_width_ and _height_), _padding_, _border_, y _margin_.
+El box model incluye el tamaño(_width_ y _height_), _padding_, _border_, y _margin_.
 ![box model](img/box_model.png)
 La imagen arriba es una representación visual del box model.  
 Cada propiedad indica el siguiente:
@@ -42,7 +42,7 @@ Vamos a agregar la siguiente declaración a la regla de `.article-body`.
 border: 3px solid darkorchid;
 ```
 Como podemos ver en el código arriba, todas las tres propiedades están en una línea del código, separadas por un espacio. 
-Por defecto, la propiedad de border tiene el valor de `medium none color`, en el que el `color` el el color actual del elemento.  
+Por defecto, la propiedad de border tiene el valor de `medium none color`, en el que el `color` es el color actual del elemento.  
 Si una o dos de las tres propiedades no están especificadas en el archivo de CSS, el valor por defecto va a mostrarse. 
   
 Con la propiedad de`border-radius`, podemos crear un box con el borde redondeado o podemos crear un círculo.  
@@ -50,7 +50,7 @@ Vamos a agregar la siguiente regla a `.article-body`.
 ```css
 border-radius: 5px;
 ```
-Los cuatro esquina del borde tienen radio de 5 píxeles. Eso significa que las esquinas tiene la misma curvatura de un círculo con el radio de 5 píxeles.  
+Los cuatro esquinas del borde tienen radio de 5 píxeles. Eso significa que las esquinas tiene la misma curvatura de un círculo con el radio de 5 píxeles.  
 Si ponemos el valor de radio igual como la altura del box o como 100%, tendremos un círculo perfecto.  
   
 ## Padding
@@ -130,7 +130,7 @@ El valor más grande entre dos vertical margins va a ser la distancia entre elem
 Todos los componentes(width, height, padding, border, margin) constituyen el tamaño de un elemnto.  
 Pero a veces, estos componentes resulta en un elemento **más grande que el área designada**.  
 Para ver todos los elementos, utilizamos la propiedad de `overflow`.  
-La propiedad de `overflow` decide cómo muestra el contenido que rebalsa fuera del box.  
+La propiedad de `overflow` decide cómo se muestra el contenido que rebalsa fuera del box.  
 Puede ser uno de los siguientes:
 1. `hidden`: el contenido que rebalsa estará **escondido** 
 2. `scroll`: un **scrollbar** va a agregarse al box para que el resto del contenido puedan aparecerse por scrolling
