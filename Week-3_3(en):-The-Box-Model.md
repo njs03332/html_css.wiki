@@ -80,7 +80,7 @@ you can write it all at once like the following.
 padding: 6px 11px 4px 9px;
 ```
 Each of the values correspond to the amount of padding in a clockwise rotation.  
-When using this method, you must specify a padding value for all 4 sides.  
+When using this method, **you must specify a padding value for all 4 sides.**  
   
 If the top and bottom values are equal, and the left and right values are equal like below,
 ```css
@@ -96,7 +96,7 @@ padding: 5px 10px;
   
 ## Margin
 Margin refers to the space directly outside of the box.  
-This property is used when you want different boxes to have space between each other.  
+This property is used when you want different boxes to **have space between each other**.  
 Try adding the following declaration to your `.article-body` rule and check it on your browser.  
 ```css
 margin: 20px;
