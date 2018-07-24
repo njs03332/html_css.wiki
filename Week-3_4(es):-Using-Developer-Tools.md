@@ -1,29 +1,28 @@
-# Using Developer Tools
-> The browser let's you inspect elements on the page via the feature _developer tools_. Let's learn how to take advantage of this feature!  
+# Usar Herramienta de Desarrollador(Developer Tools)
+> El navegador les permite examinar los elementos en la página web a través de _la herramienta de desarrollador(developer tools)_. Vamos a aprender cómo podemos aprovecharla!  
   
 ## 
-If you press the `F12` button on your blog page, you will see the developer tools.  
+Si pulsan el botón de `F12` en la página, pueden ver la herramienta de desarrollador.  
 ![developer tools](img/developer_tools.png)
-On the left panel, you can see the bird's eye view of your HTML structure.  
-You can hover over the panel with your mouse, and they will outline the element that you are hovering over on the browser.  
+En el panel izquierda, pueden ver la estructura total de HTML.  
+Pueden revisar el panel con el ratón y se indican los elementos que les interesan en el navegador.  
   
 ![mouse hovering](img/dt_mouse_hover.png)
-If you click the icon specified on the above image, you can hover over the elements on the browser and see the according HTML code of that element on the left panel.  
+Si hacen clic en el ícono especificado en la imagen arriba, pueden ver el código de HTML en el panel izquierda.  
   
-On the right panel, the CSS code is shown.  
+En el panel derecho, el código de CSS está mostrado.  
 ![right panel features](img/dt_right_panel.png)
-By clicking on one of the HTML elements on the left panel(①), you can see the CSS rules applied to the element.  
-On the top right corner of the right section, we can see where in our stylesheet this rule is located(②).  
-The declarations that are overridden have a cross line on them.  
-You can also try temporarily changing the values of properties or add new declarations to a rule to test them(③).  
-This is a temporary change that will be gone as soon as you refresh your page.  
+Con el clic en los elementos de HTML el panel izquierda(①), pueden ver las reglas de CSS aplicadas al elemento.  
+En la esquina derecha en el top de la sección derecha, pueden ver dónde la regla está situada en el stylesheet(②).  
+También pueden cambiar los valores de las propiedades o añadir nuevas declaraciones a las reglas para examinarlas temporalmente(③). 
+Es un cambio temporal por eso si actualizan la página se desaparece el cambio.  
   
-To sum up, it is good to use developer tools for the following purposes:
-1. **Tracking down where properties are coming from**  
-You can track down which properties of the element are coming from which rules on the right panel.  
-As web sites become more and more complex, it's important to be able to trace down where a certain property is coming down from.  
-2. **Experimenting or Troubleshooting**  
-It is useful to use developer tools to experiment or troubleshoot the ability to add or change things.
-3. **Inspiration from other websites**  
-You can check other websites using developers tools, too.  
-If you think a layout or a design of a certain web page is nice, you can take a look at its HTML and CSS code using developers tools and emulate them on your own page.  
+En resumen, es útil usar la herramienta de desarrollador porque:
+1. **Podemos averiguar de dónde vienen las propiedades**  
+Pueden ver de cuáles reglas vienen las propiedades de los elementos en el panel derecha. 
+Si una página web es más complicada, es importante averiguar de dónde viene una propiedad.  
+2. **Podemos experimentar o hacer troubleshooting**  
+Podemos utilizar la herramienta de desarrollador para agregar o cambiar cosas.
+3. **Podemos obtener la inspriración desde otras páginas**  
+Pueden revisar otras páginas usando la herramienta de desarrollador también.  
+Si piensan que el diseño de una página es bueno, pueden ver los códigos de HTML y CSS para aplicarlos en sus propias páginas.  
