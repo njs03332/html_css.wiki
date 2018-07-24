@@ -1,13 +1,13 @@
 # Agregar CSS a HTML
-> En la primera clase, ya aprendimos que CSS se usa para agregar estilos mientras HTML construye la estructura de página web. Vamos a aprender como podemos utilizar CSS para una página más decorada!  
+> En la primera clase, ya aprendimos que CSS se usa para agregar estilos mientras HTML construye la estructura de página web. Vamos a aprender cómo podemos utilizar CSS para una página más decorada!  
   
-Antes de empezar, vamos a crear una carpeta en el escritorio (or en sus llaves si las tienen) nombrada `fecha-su nombre`.  
+Antes de empezar, vamos a crear una carpeta en el escritorio (o en sus llaves si las tienen) nombrada `fecha-su nombre`.  
 Y hagan clic abajo para copiar los archivos en la carpeta que hemos creado.      
 [index.html](3rd_week/index.html)  
 [about.html](3rd_week/about.html)  
 [memo.html](3rd_week/memo.html)  
 [seoul image](3rd_week/img/seoul.jpg)  
-Ahora, vamos a crear otra carpeta nombrada `img` en su carpeta de `fecha-su nombre` y vamos a desplazar el archivo de 
+Ahora, vamos a crear otra carpeta nombrada `img` en su carpeta de `fecha-su nombre` y vamos a desplazar el archivo 
  `seoul.jpg` a la carpeta `img`. (Ctrl + X, Ctrl + V)  
   
 ## Estilo Inline(Inline Styles)
@@ -15,7 +15,7 @@ Vamos a añadir el siguiente atributo en el primer tag de `h1` en el archivo `in
 ```html
 style="color: red;"
 ```
-Estilo inline es una manera rápido y simple para añadir estilo a los elementos de HTML.  
+Estilo inline es una manera rápida y simple para añadir estilo a los elementos de HTML.  
 Si quieren agregar más que un estilo, pueden escribir más atributos como se muestra abajo.  
 ```html
 style="color: red; font-size: 20px;"
@@ -34,7 +34,7 @@ Vamos a agregar el siguiente código dentro del elemento `<head>` en el archivo 
 ```
 En el navegador, podemos ver el estilo ya está aplicado.  
 Es una manera útil para aplicar y mantener estilos a varios elementos de una vez.  
-Pueden especificar a cual elemento quieren aplicar el estilo mientras estilo inline no puede hacer lo mismo.  
+Pueden especificar a cuál elemento quieren aplicar el estilo mientras estilo inline no puede hacer lo mismo.  
   
 ## Utilizar el archivo `.css`
 Pero, si el código de CSS se vuelve más complicado, es mejor separar el archivo de CSS.  
