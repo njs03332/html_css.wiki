@@ -21,7 +21,7 @@ If you want to add more than one style with inline styles, simply keep adding to
 style="color: red; font-size: 20px;"
 ```  
   
-### The `<style>` tag
+## The `<style>` tag
 HTML allows you to write CSS code in its own dedicated section with the `<style>` element.  
 Try adding the following code inside the `<head>` element in `index.html`.  
 ```html
