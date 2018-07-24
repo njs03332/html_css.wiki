@@ -105,7 +105,8 @@ Just like the `padding` property, you can be specific about the amount of margin
 1. `margin-top`
 2. `margin-right`
 3. `margin-bottom`
-4. `margin-left`
+4. `margin-left`  
+  
 It is common to see margin values used for a specific side of an element.  
   
 ### Shortcuts for the `margin` property
@@ -122,19 +123,20 @@ Both of the above codes are valid CSS codes.
 One major difference between `padding` and `margin` is that top and bottom margins, also called vertical margins, _collapse_, while top and bottom padding does not.  
 ![margin collapse](img/margin_collapse.png)
 Horizontal margins (left and right) are always displayed and added together.  
-However, vertical margins do not add. The larger of the two adjacent vertical margins sets the distance between adjacent elements.  
+However, _vertical margins do not add._  
+The larger of the two adjacent vertical margins sets the distance between adjacent elements.  
   
 ## Overflow
 All of the components(width, height, padding, border, margin) add up to comprise an element's size.  
-But sometimes, these components result in an element that is larger than the parent's containing area . 
+But sometimes, these components result in an element that is **larger than the parent's containing area**.  
 To ensure that we can view all such elements, we can use the `overflow` property.  
 The `overflow` property controls what happens to content that overflows outside its box.  
 It can be set to one of the following:
-1. `hidden`: any content that overflows will be hidden from view
-2. `scroll`: a scrollbar will be added to the element's box so that the rest of the content can be viewed by scrolling
-3. `visible`: the overflow content will be displayed outside the containing element. (default)  
+1. `hidden`: any content that overflows will be **hidden** from view
+2. `scroll`: a **scrollbar** will be added to the element's box so that the rest of the content can be viewed by scrolling
+3. `visible`: the overflow content will be displayed **outside** the containing element. (default)  
   
-For example, if a `div`'s overflow property is set to `scroll`, all children of this `div` will display overflowing content with a scroll bar.  
+For example, if a `div`'s `overflow` property is set to `scroll`, all children of this `div` will display overflowing content with a scroll bar.  
 Try changing the `height` and adding a `overflow` property to the `.article-body` rule.  
 ```css
 height: 300px;
@@ -144,12 +146,12 @@ overflow: scroll;
 ## Visibility
 Elements can be hidden from view with the `visibility` property.  
 The visibility property can be set to one of the following values:
-1. hidden: hides an element
-2. visible: displays an element (default)  
+1. `hidden`: hides an element
+2. `visible`: displays an element (default)  
   
 Try adding the following declaration to the `.article-body` rule.  
 ```css
 visibility: hidden;
 ```
-You will notice that the contents of the element is hidden but there is still an empty space where the element is intended to be displayed.  
+You will notice that the contents of the element is hidden but _there is still an empty space where the element is intended to be displayed._  
 (To completely remove the element from the web page, you should use `display: none;`)
