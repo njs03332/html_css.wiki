@@ -21,7 +21,7 @@ Si quieren agregar más que un estilo, pueden escribir más atributos como se mu
 style="color: red; font-size: 20px;"
 ```  
   
-### El tag `<style>`
+## El tag `<style>`
 Si utilizan el elemento `<style>`, pueden escribir el código de CSS en las secciones designadas en HTML.  
 Vamos a agregar el siguiente código dentro del elemento `<head>` en el archivo `index.html`.  
 ```html
