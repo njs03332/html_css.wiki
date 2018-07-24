@@ -26,3 +26,9 @@ Podemos utilizar la herramienta de desarrollador para agregar o cambiar cosas.
 3. **Podemos obtener la inspriración desde otras páginas**  
 Pueden revisar otras páginas usando la herramienta de desarrollador también.  
 Si piensan que el diseño de una página es bueno, pueden ver los códigos de HTML y CSS para aplicarlos en sus propias páginas.  
+
+##
+Son las paginas en donde podemos practicar y aprender mas sobre CSS!  
+[w3cschools](https://www.w3schools.com/css/)  
+[css cheatsheet](https://htmlcheatsheet.com/css/)  
+[css selector game](https://flukeout.github.io/)  
