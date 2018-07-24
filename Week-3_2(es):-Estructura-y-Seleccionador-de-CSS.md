@@ -3,7 +3,7 @@
   
 ## Estructura de CSS
 ![css rule structure](img/css_rule.jpg)  
-Son las normas típicas de CSS.  
+Son las reglas típicas de CSS.  
 * Seleccionador(Selector): se usa para indicar la parte a que queremos aplicar el estilo
 * Bloque de Declaración(Declaration Block): dentro de `{}`, se usa para especificar cómo queremos aplicar estilos para cambiar el diseño en la parte que hemos seleccionado
 * Declaración(Declaration): consiste en propiedad(property) y su valor(value) en la forma de `propiedad: valor;`
@@ -14,7 +14,7 @@ CSS puede seleccionar los elementos de HTML usando tag, class, or ID.
 Vamos a aprender cada uno.
 ### 1. Seleccionador de Tag(Tag Selector)  
 Como hicimos antes, podemos utilizar el nombre de tag como un seleccionador para aplicar el estilo a todos los elementos con el nombre en la página web.  
-Tenemos una regla para tag `<h1>`. Entonces vamos a modificar la regla y agregar otra para tag `<p>`.  
+Tenemos una regla para tag `<h1>`. Entonces vamos a modificar la regla y agregar otra para el tag `<p>`.  
 ```css
 h1 {
   color: red;
@@ -34,7 +34,7 @@ No solo podemos usar tag name sino también podemos usar otras maneras para util
 Los elementos de HTML pueden tener más que un tag name. Pueden tener atributos también!  
 Uno de ellos es el atributo `class` que usamos en la clase anterior.  
 Aprendimos que el atributo `class` se usa para aplicar estilo a la página en la manera coherente.  
-Vamos a agregar el siguiente código al archivo de `blog.css`.  
+Vamos a agregar el siguiente código al archivo `blog.css`.  
 ```css
 .south-korea {
   text-transform: uppercase;
@@ -63,13 +63,13 @@ Como el ejemplo, podemos agregar varias clases al atributo `class` de un element
 No es necesario escribir muchas veces las clases para cada estilo. Es posible ´mix and match´ las clases de CSS para crear varios estilos.  
   
 ### 3. Seleccionador de ID(ID Selector)
-Podemos aplicar un estilo a un elemento específico en la manera única(_a pesar de las clases aplicadas a un elemento_) usando el atributo `id`.  
+Podemos aplicar un estilo a un elemento específico en la manera única(_a pesar de varias clases aplicadas a un elemento_) usando el atributo `id`.  
 Un ID se usa para solo un elemento mientras las clases puede reusarse en muchos elementos.  
 Vamos a agregar el atributo `id` al tag `<p>` en el `<footer>`. 
 ```html
 <p id="corp-name">&copy; YURI Corp. </p>
 ```
-Then let's add the following rule to our `.css` file.
+Luego, vamos a agregar la siguiente regla al archivo `.css`.
 ```css
 #corp-name {
   font-family: cursive;
@@ -79,7 +79,7 @@ Then let's add the following rule to our `.css` file.
 Para seleccionar un elemento con el atributo `id`, necesitamos utilizar un hashtag justo antes del nombre de `id`.  
   
 ## Especificidad (Specificity)
-La especificidad es el orden con que el navegador decide cual estilo de CSS va a aplicarse cuando más que un estilo está aplicado en el mismo tiempo.  
+La especificidad es el orden con que el navegador decide cuál estilo de CSS va a aplicarse cuando más que un estilo está aplicado en el mismo tiempo.  
 **IDs son más específicos que las clases y las clases son más específicas que los tags.**  
 Por ejemplo, vamos a agregar el atributo `class` al nombre de nuestra corporación como se muestra abajo.  
 ```html
@@ -94,7 +94,7 @@ También, vamos a agregar la siguiente regla.
 ```
 Podemos ver que el nombre de la corporación no se ha cambiado a gris ni a rojo.  
 Es porque el navegador selecciona la regla más específica, en este caso es la regla de seleccionador ID. 
-Vamos a borrar el atributo `id` en el tag `<p>` por ahora.  
+Vamos a borrar el atributo `id` en el tag `<p>` temporalmente.  
 Ahora podemos ver el nombre de la corporación en el color rojo, que significa que el seleccionador de clase es más específico que el seleccionaador de tag.
   
 > **Nota**: La mejor práctica es aplicar estilos a los elementos usando **los seleccionadores de baja especificidad**, para utilizar los seleccionadores de alta especificidad cuando necesitamos un nuevo estilo.  
@@ -135,7 +135,7 @@ Seleccionar los elementos en esta manera puede hacer los seleccionadores mucho m
   
 ### Chaining y Especificidad(Chaining and Specificity)
 Agregar más que un tag, una clase, o un ID al seleccionador de CSS **aumenta** la especificidad del seleccionador de CSS.  
-Por ejemplo, tenemos ambas reglas en el archivo de CSS.  
+Por ejemplo, tenemos dos reglas en el archivo de CSS.  
 ```css
 p {
   font-size: 20px;
@@ -150,7 +150,7 @@ p {
 Aunque ambas reglas define cómo el elemento `p` parece, en el navegador, podemos ver que el segundo estilo está aplicado en el primer artículo.  
 
 ### Varios Seleccionadores
-Podemos agregar estilos a varios seleccionadores de CSS usando coma de una vez.  
+Podemos agregar estilos a varios seleccionadores de CSS de una vez usando coma.  
 Por ejemplo, vamos a cambiar la regla de `.corp-name` como se muestra abajo.  
 ```css
 .corp-name {
