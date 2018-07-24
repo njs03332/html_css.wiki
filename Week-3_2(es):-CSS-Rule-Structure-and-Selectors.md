@@ -1,20 +1,20 @@
-# CSS Rule Structure and Selectors
-> Now let's learn the syntax of CSS!  
+# Estructura y Seleccionador de CSS
+> Ahora vamos a aprender sobre sintaxis de CSS!  
   
-## CSS Rule Structure
+## Estructura de CSS
 ![css rule structure](img/css_rule.jpg)  
-This is how a typical CSS rule looks like.  
-* Selector: indicates the part we are going to apply the style to
-* Declaration Block: within the `{}`, specify how we want to style the part we selected
-* Declaration: consisted of property and its value in the form of `property: value;`
-* We can have as many declarations inside a rule as we like.
+Son las normas típicas de CSS.  
+* Seleccionador(Selector): se usa para indicar la parte a que queremos aplicar el estilo
+* Bloque de Declaración(Declaration Block): dentro de `{}`, se usa para especificar cómo queremos aplicar estilos para cambiar el diseño en la parte que hemos seleccionado
+* Declaración(Declaration): consiste en propiedad(property) y su valor(value) en la forma de `propiedad: valor;`
+* Podemos poner más que una declaración si queremos.
   
-## Different Types of Selectors
-CSS can select HTML elements by tag, class, or ID.  
-Let's learn about each of them.
-### 1. Tag Selector  
-As we did earlier, we can use a tag name as a selector to apply the style to all the elements of that name on our page.  
-We already have a rule for the `<h1>` tag. Let's modify the rule and add another one for the `<p>` tag.  
+## Varios Tipos de Seleccionadores
+CSS puede seleccionar los elementos de HTML usando tag, class, or ID.  
+Vamos a aprender cada uno.
+### 1. Seleccionador de Tag(Tag Selector)  
+Como hicimos antes, podemos utilizar el nombre de tag como un seleccionador para aplicar el estilo a todos los elementos con el nombre en la página web.  
+Tenemos una regla para tag `<h1>`. Entonces vamos a modificar la regla y agregar otra para tag `<p>`.  
 ```css
 h1 {
   color: red;
@@ -27,25 +27,25 @@ p {
   font-family: Arial;
 }
 ```
-You will see that the rule is applied to every `<p>` element.  
+Ahora podemos ver que la regla está aplicada a cada elemento `<p>`.  
   
-### 2. Class Selector
-CSS is not limited to selecting elements by tag name.  
-HTML elements can have more than just a tag name. They can also have attributes!  
-One common element is the `class` attribute, which we used last time.  
-We've learned that the `class` attribute can be used to style our page in a consistent way.  
-Let's add the following code to our `blog.css` file.  
+### 2. Seleccionador de Clase(Class Selector)
+No solo podemos usar tag name sino también podemos usar otras maneras para utilizar CSS.  
+Los elementos de HTML pueden tener más que un tag name. Pueden tener atributos también!  
+Uno de ellos es el atributo `class` que usamos en la clase anterior.  
+Aprendimos que el atributo `class` se usa para aplicar estilo a la página en la manera coherente.  
+Vamos a agregar el siguiente código al archivo de `blog.css`.  
 ```css
 .south-korea {
   text-transform: uppercase;
   color: blueviolet;
 }
 ```
-To select an HTML element by its class, a period must come in front of the class name.  
+Para seleccionar un elemento de HTML con su clase, un punto viene justo antes del nombre de clase.  
   
-It is possible to add more than one class name to an HTML element's `class` attribute.  
-For example, let's say we want to make the title of our article darkgreen and bold.  
-We can add two rules like below.  
+Es posible añadir más que un nombre de clase al atributo `class` en un elemento de HTML.  
+Por ejemplo, digamos que queremos hacer el título del artículo negrita y color de darkgreen.  
+Entonces podemos añadir dos reglas como se muestra abajo.  
 ```css
 .darkgreen {
   color: darkgreen;
@@ -55,17 +55,17 @@ We can add two rules like below.
   font-weight: bold;
 }
 ```
-Then, we can include both of these classes to a single element.  
+Después, podemos incluir ambas clases a un elemento.  
 ```html
 <h2 class="darkgreen bold">...</h2>
 ```
-Like this, we can add multiple classes to an element's `class` attribute by separating them with a space.  
-This prevents us from writing a custom class for every style combination needed, and enables us to mix and match CSS classes to create many unique styles.  
+Como el ejemplo, podemos agregar varias clases al atributo `class` de un elemento separándolas con un espacio.  
+No es necesario escribir muchas veces las clases para cada estilo. Es posible ´mix and match´ las clases de CSS para crear varios estilos.  
   
-### 3. ID Selector
-We can style a specific element uniquely(_regardless of classes applied to the element_) by using an `id` attribute.  
-While classes are meant to be reused over many elements, an ID is meant to style only one element.  
-Let's add an `id` attribute to our `<p>` tag in the `<footer>`. 
+### 3. Seleccionador de ID(ID Selector)
+Podemos aplicar un estilo a un elemento específico en la manera única(_a pesar de las clases aplicadas a un elemento_) usando el atributo `id`.  
+Un ID se usa para solo un elemento mientras las clases puede reusarse en muchos elementos.  
+Vamos a agregar el atributo `id` al tag `<p>` en el `<footer>`. 
 ```html
 <p id="corp-name">&copy; YURI Corp. </p>
 ```
@@ -76,66 +76,66 @@ Then let's add the following rule to our `.css` file.
   color: rebeccapurple;
 }
 ```
-To select an element by its `id` attribute, we need to prepend the `id` name with a hashtag.  
+Para seleccionar un elemento con el atributo `id`, necesitamos utilizar un hashtag justo antes del nombre de `id`.  
   
-## Specificity
-Specificity is the order by which the browser decides which CSS styles will be displayed when 2 or more styles are competing with one another.  
-**IDs are more specific than classes, and classes are more specific than tags.**  
-For example, let's add a `class` attribute to our corporation name like below.  
+## Especificidad (Specificity)
+La especificidad es el orden con que el navegador decide cual estilo de CSS va a aplicarse cuando más que un estilo está aplicado en el mismo tiempo.  
+**IDs son más específicos que las clases y las clases son más específicas que los tags.**  
+Por ejemplo, vamos a agregar el atributo `class` al nombre de nuestra corporación como se muestra abajo.  
 ```html
 <p id="corp-name" class="corp-name">
 ```
-Then let's try adding `color: grey;` to `p` rule.  
-Also, let's add the following rule.
+Y ahora, vamos a agregar `color: grey;` a `p`.  
+También, vamos a agregar la siguiente regla.
 ```css
 .corp-name {
   color: red;
 }
 ```
-You will notice that the corporation name has not changed to grey nor red.  
-This is because the browser selects the more specific rule, which is the rule specified by the ID selector in this case.  
-Let's try erasing the `id` attribute of the `<p>` tag temporarily.  
-Now you can see the corporation name in red, which means the class selector is more specific than the tag selector.  
+Podemos ver que el nombre de la corporación no se ha cambiado a gris ni a rojo.  
+Es porque el navegador selecciona la regla más específica, en este caso es la regla de seleccionador ID. 
+Vamos a borrar el atributo `id` en el tag `<p>` por ahora.  
+Ahora podemos ver el nombre de la corporación en el color rojo, que significa que el seleccionador de clase es más específico que el seleccionaador de tag.
   
-> **Note**: A best practice is to style elements while using the **lowest degree of specificity**, so that if an element needs a new style, it is easy to override using a more specific selector.  
-To make styles easy to edit, style with a tag selector if possible. If not, add a class selector. If that is not specific enough, then consider using an ID selector.  
+> **Nota**: La mejor práctica es aplicar estilos a los elementos usando **los seleccionadores de baja especificidad**, para utilizar los seleccionadores de alta especificidad cuando necesitamos un nuevo estilo.  
+Para editar los estilos en una manera más fácil, usen los seleccionadores de tag si se puede. Si no se puede, agreguen seleccionadores de clase. Al final, consideren utilizar los seleccionadores de ID si necesita un estilo más específico.  
   
-## Using more than one selector
-### Chaining Selectors
-We can require an HTML element to have two or more CSS selectors at the same time when writing CSS rules.  
-Let's add the following `class` attribute to `<p>` elements which contain the date of each article, and `<footer>` elements which contain the number of comments and likes.  
+## Usar más que un seleccionador
+### Chaining los Seleccionadores(Chaining Selectors)
+En algunos casos, necesitaríamos un elemento de HTML con dos o más seleccionadores de CSS en el mismo tiempo.
+Vamos a agregar el siguiene atributo de `class` al elemento de `<p>` que contiene la fecha de cada artículo y al elemento de `<footer>` que contiene el número de comentarios y likes.  
 ```html
 class="highlight"
 ```
-Then let's add the following rule to our CSS file.
+Luego, vamos a agregar la siguiente regla al archivo de CSS.
 ```css
 p.highlight {
   background: yellow;
 }
 ```
-You will notice that the style has been applied to only the `<p>` elements with the `highlight` class.  
-We can combine multiple selectors(_chain_ selectors) like above.  
+Podemos ver que el estilo está aplicado solo a los elementos de `<p>` con la clase `highlight`.  
+Podemos combinar varios seleccionadores(_chain_ selectors) como se muestra arriba.  
   
-### Nested Elements
-We can also select elements that are nested within other elements.  
-For example, let's add a class to our first `<article>` tag.  
+### Elementos Nested(Nested Elements)
+Podemos seleccionar los elementos que están nested dentro de otros elementos.  
+Por ejemplo, vamos a agregar una clase al tag de `<article>`.  
 ```html
 <article class="first-article">
 ```
-Then let's add the following rule to our CSS file.  
+Luego, vamos a agregar la siguiente regla al archivo de CSS.  
 ```css
 .first-article p {
   color: darkblue;
 }
 ```
-You can see that only the `<p>` element nested inside the element that has `first-article` as its `class` attribute is affected by the style.  
-We can select nested `<p>` elements by adding `p` to the selector, separated by a space, resulting in `.first-article p`.  
+Podemos ver que solo el elemento `<p>` que está nested dentro del elemento que tenga el valor `first-article` como su atributo `class` ha cambiado su estilo según la regla.  
+Podemos seleccionar el elemento `<p>` que está nested por agregar `p` al seleccionador y por separar por un espacio, que resulta en `.first-article p`.  
   
-Selecting elements in this way can make our selectors even more specific by making sure they appear in the context we expect.  
+Seleccionar los elementos en esta manera puede hacer los seleccionadores mucho más específicos y nos asegura de que se muestra en la manera que esperaba.  
   
-### Chaining and Specificity
-Adding more than one tag, class, or ID to a CSS selector **increases** the specificity of the CSS selector.  
-For example, we have both of the following rules in our CSS file.  
+### Chaining y Especificidad(Chaining and Specificity)
+Agregar más que un tag, una clase, o un ID al seleccionador de CSS **aumenta** la especificidad del seleccionador de CSS.  
+Por ejemplo, tenemos ambas reglas en el archivo de CSS.  
 ```css
 p {
   font-size: 20px;
@@ -147,18 +147,18 @@ p {
   color: darkblue;
 }
 ```
-Although both of these rules define what a `p` element should look like, in our browser, we can check that the second style is applied instead of the first one in our first article.  
+Aunque ambas reglas define cómo el elemento `p` parece, en el navegador, podemos ver que el segundo estilo está aplicado en el primer artículo.  
 
-### Multiple Selectors
-By using a comma, we can add CSS styles to multiple CSS selectors all at once.  
-For instance, let's change the `.corp-name` rule like below.  
+### Varios Seleccionadores
+Podemos agregar estilos a varios seleccionadores de CSS usando coma de una vez.  
+Por ejemplo, vamos a cambiar la regla de `.corp-name` como se muestra abajo.  
 ```css
 .corp-name {
   color: darkgreen;
 }
 ```
-We can notice that the `.darkgreen` rule has the same declaration block as the `.corp-name` rule.  
-To keep the code concise, we can apply the same style to both like below.  
+Podemos ver que la regla de `.darkgreen` tiene el mismo bloque de declaración como la regla de `.corp-name`.  
+Podemos aplicar el mismo estilo a ambos como se muestra abajo.  
 ```css
 .corp-name, .darkgreen {
   color: darkgreen
