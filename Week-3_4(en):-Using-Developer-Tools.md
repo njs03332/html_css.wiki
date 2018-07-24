@@ -27,3 +27,10 @@ It is useful to use developer tools to experiment or troubleshoot the ability to
 3. **Inspiration from other websites**  
 You can check other websites using developers tools, too.  
 If you think a layout or a design of a certain web page is nice, you can take a look at its HTML and CSS code using developers tools and emulate them on your own page.  
+  
+  
+##
+Here are some sites you can visit to practice and learn more about CSS!  
+[w3cschools](https://www.w3schools.com/css/)  
+[css cheatsheet](https://htmlcheatsheet.com/css/)  
+[css selector game](https://flukeout.github.io/)  
