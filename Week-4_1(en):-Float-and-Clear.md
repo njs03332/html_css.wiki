@@ -43,7 +43,7 @@ Then, let's add the following CSS code.
 If you set the `max-width` property for an element, the element will have a maximum width of 800 pixels, and no bigger.  
 If you set `margin-left` and `margin-right` properties to `auto`, the content will be centered horizontally.  
   
-  
+<br/>
 ### `width` vs. `max-width`
 As mentioned previously, block-level elements by default take up the full width available.  
 To change this(_break the flow_), we can use the `width` or `max-width` property.  
