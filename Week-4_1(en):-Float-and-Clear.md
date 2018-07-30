@@ -9,7 +9,7 @@ Then copy & paste or download below files.
 Additionally, make a file named `blog.css` in your directory.  
   
 ## HTML Flow
-As we've already seen while dealing with pure HTML code, an HTML document already has its own rules for displaying and _positioning_ elements even without any CSS applied.  
+As we've already seen while dealing with pure HTML code, an HTML document already has its own rules for _displaying and positioning_ elements even without any CSS applied.  
 * **fluidity**: how the content adapts to browser dimensions
 * **ordering**: in which order elements appear
 * **stacking**: how elements appear on top of each other  
