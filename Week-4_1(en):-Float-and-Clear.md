@@ -55,6 +55,9 @@ Try resizing the browser window to less than 800 pixels wide, and see how the co
   
 > **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels. This is because setting them by pixels might lead to overflows in small devices.  
   
+<br/>
+<br/>
+
   
 Now let's add a element for sidebar above the first `<article>` element.  
 We will use the `<nav>` element since the sidebar will be a navigation bar to navigate through different categories of our blog.  
