@@ -160,4 +160,5 @@ Then, let's add the following CSS code.
 ```
 This is not to memorize, but to copy and paste every time you have this problem when using `float`.  
 Now you will see that the border appears properly.  
-
+  
+We can reuse this `clearfix` class anywhere on our page where we have a parent or a container element with floated children, and we need that element to be able to recognize its child elements.  
