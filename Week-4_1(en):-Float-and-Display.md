@@ -1,6 +1,10 @@
 # Float and Display
-Before starting, please download the below file!
-[4th week materials](4th_week)
+Before starting, please create a directory named `date-your name` in your computer or your USB.  
+Then copy & paste or download below files.    
+[index.html](4th_week/index.html)  
+[screen.css](4th_week/css/screen.css)  
+[seoul.jpg](4th_week/img/seoul.jpg)  
+  
 ## HTML Flow
 As we have seen while dealing with pure HTML code, an HTML document already has its own rules for displaying and _positioning_ elements even without any CSS applied.  
 * **fluidity**: how the content adapts to browser dimensions
