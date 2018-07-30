@@ -30,6 +30,8 @@ Here, the sidebar and the main area sit side by side one another.
 Before creating a sidebar, let's make the content of the whole page have a maximum width.  
 This is important because it is hard for the human eye to read text when it is spread throughout the horizontal space of the entire browser window.  
 To do this, let's create a `<div>` with `class="container"` and put the whole content in the `<body>` element inside the `<div>`.  
+<img src="img/container_div.png" alt="add div container" width="50%">  
+  
 Then, let's add the following CSS code. 
 ```css
 .container {
@@ -41,8 +43,8 @@ Then, let's add the following CSS code.
 If you set the `max-width` property for an element, the element will have a maximum width of 800 pixels, and no bigger.  
 If you set `margin-left` and `margin-right` properties to `auto`, the content will be centered horizontally.  
   
-<div style="margin-left: 20px;">
-### `width` vs. `max-width`
+
+#### `width` vs. `max-width`
 As mentioned previously, block-level elements by default take up the full width available by default.  
 To change this(_break the flow_), we can use the `width` or `max-width` property.  
 If you use `width` (with pixels), the element will have a fixed width that _does not change_ according to the browser size.  
@@ -50,10 +52,7 @@ However, if you use `max-width`, the element will be _resized_ when the browser 
 This is useful when making a site usable on small devices.  
 Try resizing the browser window to less than 800 pixels wide, and see how the container resizes its width!  
   
-> **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels.  
-This is because setting them by pixels might lead to overflows in small devices.  
-  
-</div>
+> **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels. This is because setting them by pixels might lead to overflows in small devices.  
+
   
 
-![add div container](img/container_div.png)
