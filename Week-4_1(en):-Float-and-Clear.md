@@ -45,11 +45,12 @@ If you set `margin-left` and `margin-right` properties to `auto`, the content wi
   
   
 ### `width` vs. `max-width`
-As mentioned previously, block-level elements by default take up the full width available by default.  
+As mentioned previously, block-level elements by default take up the full width available.  
 To change this(_break the flow_), we can use the `width` or `max-width` property.  
+  
 If you use `width` (with pixels), the element will have a fixed width that _does not change_ according to the browser size.  
 However, if you use `max-width`, the element will be _resized_ when the browser width is smaller than the `max-width` value.  
-This is useful when making a site usable on small devices.  
+`max-width` is useful when making a site usable on small devices.  
 Try resizing the browser window to less than 800 pixels wide, and see how the container resizes its width!  
   
 > **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels. This is because setting them by pixels might lead to overflows in small devices.  
