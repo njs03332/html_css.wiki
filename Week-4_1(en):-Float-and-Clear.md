@@ -44,8 +44,7 @@ If you set the `max-width` property for an element, the element will have a maxi
 If you set `margin-left` and `margin-right` properties to `auto`, the content will be centered horizontally.  
   
   
-<hr>
-#### `width` vs. `max-width`
+### `width` vs. `max-width`
 As mentioned previously, block-level elements by default take up the full width available.  
 To change this(_break the flow_), we can use the `width` or `max-width` property.  
   
@@ -55,8 +54,6 @@ However, if you use `max-width`, the element will be _resized_ when the browser 
 Try resizing the browser window to less than 800 pixels wide, and see how the container resizes its width!  
   
 > **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels. This is because setting them by pixels might lead to overflows in small devices.  
-  
-<hr>
   
   
 Now let's add a element for sidebar above the first `<article>` element.  
