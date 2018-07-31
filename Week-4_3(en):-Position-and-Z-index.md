@@ -80,6 +80,7 @@ This is because when we changed the position of the header to `fixed`, we remove
 When boxes on a web page have a combination of different positions, the boxes can **overlap** with each other, making the content difficult to read.  
 The `z-index` property controls how far "back" or how far "forward" an element should appear on the web page when elements overlap.  
 You can think of the page as a 2-dimensional space with x and y indexes, but if you add a new z axis(that penetrates the page), you think of the browser as a 3-dimensional space.  
+  
 The `z-index` property accepts integer values.  
 The order of the integer guides the browser on the order in which elements should be displayed on the web page.  
 The greater the `z-index` is, the more forward the element comes out.  
