@@ -19,8 +19,9 @@ The valid offset properties are:
 * `left` - moves the element right  
 * `right` - moves the element left  
   
-<img src="img/top_left.png" alt="top left" width="50%">  
-<img src="img/bottom_right.png" alt="bottom right" width="50%">  
+<img src="img/top_left.png" alt="top left" width="70%">  
+<img src="img/bottom_right.png" alt="bottom right" width="70%">  
+  
 Only one of `top` and `bottom` should be set, and only one of `left` and `right` should be set.  
   
 <br/>
