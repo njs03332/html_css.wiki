@@ -24,8 +24,7 @@ The valid offset properties are:
   
 Only one of `top` and `bottom` should be set, and only one of `left` and `right` should be set.  
   
-<br/>
-<br/>
+
 Let's try adding the following declarations to our `.sidebar` selector.  
 ```css
   display: relative;
