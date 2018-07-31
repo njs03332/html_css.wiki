@@ -1,38 +1,38 @@
-# Float and Clear
-> Last time we learned about the CSS box model. This time, let's learn ways to modify the positions of HTML elements on a page in more diverse ways!  
+# Float y Clear
+> Aprendimos sobre box model en CSS. Hoy, vamos a aprender cómo podemos modificar la posición de los elementos de HTML en una página en varias maneras! 
   
-Before starting, please create a directory named `date-your name` in your computer or your USB.  
-Then copy & paste or download below files.    
+Antes de empezar, hagan una capreta nombrada `fecha-su nombre` en en escritorio o en su llave.  
+Luego copien y peguen o descarguen siguientes archivos.    
 [index.html](4th_week/index.html)  
 [seoul.jpg](4th_week/img/seoul.jpg)  
   
-Additionally, make a file named `blog.css` in your directory.  
+Adicionalmente, en la carpeta, hagan un archivo nombrado `blog.css`.  
   
 ## HTML Flow
-As we've already seen while dealing with pure HTML code, an HTML document already has its own rules for _displaying and positioning_ elements even without any CSS applied.  
-* **fluidity**: how the content adapts to browser dimensions
-* **ordering**: in which order elements appear
-* **stacking**: how elements appear on top of each other  
+Como nos dimos cuenta cuando utilizamos el código puro de HTML, un documento de HTML ya tiene sus reglas propias sobre _cómo demostrar y posicionar_ los elementos sin aplicar CSS.  
+* **fluidity**: cómo los contenidos se modifican según las dimensiones del navegador
+* **ordering**: el orden en el cual los elementos se aparecen
+* **stacking**: cómo los elementos se aparecen encima de otros  
   
-This default behavior is called the _flow_ of elements in HTML.  
+Este valor por defecto se llama _flow_ de los elementos de HTML.  
   
-We can use several CSS properties like `height`, `width`, `float`, `position`, `z-index`, `display`, and `clear` to **disrupt** the flow.  
+Podemos utilizar varias propiedades de CSS properties como `height`, `width`, `float`, `position`, `z-index`, `display`, y `clear` para **cambiar** el flow.  
   
 ## Float
-For now, the overall structure of our page looks like this.  
+Ahora, la estructura de la página parece como esto.  
 <img src="img/block_level.png" alt="block level elements" width="50%">  
-All of the elements sit below and above one another, each taking up the entire horizontal space.  
+Todos los elementos están ubicados encima o abajo de otros, cada uno ocupando el espacio entero horizontal.  
   
-Let's try adding a **sidebar** which enables navigating to other category pages like below.  
+Vamos a añadir un **sidebar** que nos permite navegar a otras páginas como se muestra abajo.  
 <img src="img/sidebar.png" alt="page with sidebar" width="50%">  
-Here, the sidebar and the main area sit side by side one another.  
+Aquí, el sidebar y el área principa están unbicados al lado del otro.  
   
-Before creating a sidebar, let's make the content of the whole page have a maximum width.  
-This is important because it is hard for the human eye to read text when it is spread throughout the horizontal space of the entire browser window.  
-To do this, let's create a `<div>` with `class="container"` and put the whole content in the `<body>` element inside the `<div>`.  
+Antes de crear un sidebar, vamos a hacer que el contenido de la página tenga el ancho máximo(maximum width).  
+Es importante porque es díficl para los ojos leer un texto que ocupa todo el espacio horizontal de una pantalla.  
+Para hacerlo, vamos a crear un `<div>` con `class="container"` y vamos a poner todo el contenido dentro del elemento `<body>` que está dentro de `<div>`.  
 <img src="img/container_div.png" alt="add div container" width="50%">  
   
-Then, let's add the following CSS code. 
+Luego, vamos a agregar el código siguiente.
 ```css
 .container {
   max-width: 800px;
@@ -40,26 +40,26 @@ Then, let's add the following CSS code.
   margin-right: auto;
 }
 ```
-If you set the `max-width` property for an element, the element will have a maximum width of 800 pixels, and no bigger.  
-If you set `margin-left` and `margin-right` properties to `auto`, the content will be centered horizontally.  
+Si ponen la propiedad `max-width` a un elemento, el elementp tendrá el ancho máximo de 800 píxeles, y no más grande.  
+Si ponen la propieded de `margin-left` y la propiedad de `margin-right` como `auto`, el contenido estará situdado en el centro horizontalmente.
   
 ### `width` vs. `max-width`
-As mentioned previously, block-level elements by default take up the full width available.  
-To change this(_break the flow_), we can use the `width` or `max-width` property.  
+Como mencionó antes, un elemento de block-level ocupa toda la línea.  
+Para cambiarlo(_break the flow_), necesitamos utilizar la propiedad `width` o `max-width`.  
   
-If you use `width` (with pixels), the element will have a fixed width that _does not change_ according to the browser size.  
-However, if you use `max-width`, the element will be _resized_ when the browser width is smaller than the `max-width` value.  
-`max-width` is useful when making a site usable on small devices.  
-Try resizing the browser window to less than 800 pixels wide, and see how the container resizes its width!  
+Si utilizan la propiedad `width` (con píxels), el elemento tendrá un ancho fijo que _no se cambia_ según el tamaño del navegador.  
+Pero, si utilizan la propiedad `max-width`, el tamaño del elemento va a _cambiarse_ cuando el ancho del navegador es más pequeño del valor de `max-width`.  
+`max-width` se usa cuando hacen un web para los aparatos pequeños.  
+Vamos a cambiar el tamaño del navegador a menos que el ancho de 800 píxeles, y vamos a ver cómo el ancho del contenido se cambia!  
   
-> **Note**: If you set only the `max-width`, the width of the child elements need to be specified by %, not by pixels. This is because setting them by pixels might lead to overflows in small devices.  
+> **Nota**: Si ponen solo `max-width`, el ancho del elemento tiene que estar especificado con %, no con píxeles. Es porque ponerlo en píxeles tal vez resulta en exceso del contenido en los aparatos pequeños.  
   
 <br/>
 <br/>
 
   
-Now let's add a element for sidebar above the first `<article>` element.  
-We will use the `<nav>` element since the sidebar will be a navigation bar to navigate through different categories of our blog.  
+Ahora, vamos a agregar un elemento para sidebar encima del elemento `<article>`.  
+Vamos a utilizar el elemento `<nav>` porque el sidebar va a servir como una barra de navegación para navegar las varias categorías de la página.  
 ```html
         <nav class="sidebar">
              <ul>
@@ -69,17 +69,17 @@ We will use the `<nav>` element since the sidebar will be a navigation bar to na
             </ul>
         </nav>
 ```
-We don't have any of the html files indicated as `href`, so it will not function when we click on each of the `<a>` elements, but do not worry about this!  
-We just want to make a sidebar appear on the page for now.  
+Todavía no tenemos los archivos de HTML que están en `href`, por eso no hay ningún cambio cuando hacemos clic en los elementos `<a>`, pero no se preocupen!  
+Solo queremos tener un sidebar en la página por ahora.
   
-Then, let's make a `<div>` element with `class="main-area"` and put in the two `<article>` elements inside it.  
-Now, your sidebar appears above the main area.  
-In order to make our sidebar and main area appear side by side, we need to use the `float` property.  
+Luego, vamos a crear un elemento `<div>` con `class="main-area"` y vamos a poner dos elementos `<article>` dentro del elemento `<div>`.  
+Ahora, se ve el sidebar encima del área principal.  
+Para hacer que el sidebar y el área principal se situen al lado del otro, necesitamos utilizar la propiedad `float`.  
   
-The `float` property moves(or _floats_) the element as far left or as far right as possible.  
-It can be set to one of two values, `left` or `right`.  
+La propiedad `float` mueve(o _floats_) los elementos a la izquierda o a la derecha. 
+Puede tener un valor entre, `left` o `right`.  
   
-Let's add the following CSS code.  
+Vamos a agregar el siguiente código de CSS.  
 ```css
 .sidebar {
   width: 20%;
@@ -93,56 +93,56 @@ Let's add the following CSS code.
   background-color: #DBE9EE;
 }
 ```
-Notice that the `background-color` is added to clearly see the amount of area each element takes.  
-If you check the browser, you will notice that we got the aside and main-area sit side by side.  
-> **Note**: Floated elements must have a width specified. Otherwise, the element will assume the full width of its containing element, and changing the float value will not yield any visible results.  
+El `background-color` está añadido para que podamos ver el área de cada elemento.  
+Si revisamos el navegador, podemos ver que el sidebar y el área principal están situado horizontalmente.  
+> **Nota**: Los elementos con float debe tener el ancho especificado. Si no, el elemento tendrá un ancho completo y no se cambia nada aunque tiene un valor de float.  
   
 ## Clear
-When multiple floated elements on one page have different heights, it can affect their layout on the page.  
-The clear property specifies on which sides of an element floating elements are not allowed to float.  
-It can have one of the following values:  
-* `none` - Allows floating elements on both sides (default)
-* `left` - No floating elements allowed on the left side
-* `right` - No floating elements allowed on the right side
-* `both` - No floating elements allowed on either the left or the right side
-* `inherit` - The element inherits the clear value of its parent
+Si los elementos con float en una página tienen las alturas diferentes, eso puede afectar al diseño de la página.  
+La propiedad clear decide en cuál lado no se puede tener otros elementos.  
+Puede tener los cuatro valores:  
+* `none` - Permite tener elementos en ambos lados (por defecto)
+* `left` - No permite tener elementos en el lado izquierda
+* `right` - No permite tener elementos en el lado derecha
+* `both` - No permite tener elemenots en ambos lados
+* `inherit` - El elemento tiene el mismo valor de clear como su padre
   
-To test the `clear` property, let's temporarily change the width of `main-area` to `"70%"`.  
-Then, the width of the sidebar and main area totals to 90%, which leaves 10% of space.  
-If you check the browser, you will see that the footer has been moved next to the main area to fill this space.  
-To prevent this, we can use the `clear` property on the `<footer>` element.  
-Let's add `class="blog-footer"` to our footer element with corporation name.  
-Then, let's add the following CSS code.  
+Para revisar la propiedad `clear`, vamos a cambiar el ancho del `área principal` a `"70%"`.  
+Luego, el ancho del sidebar y el área principal suman a 90% de la pantalla y queda el 10% del espacio.
+Si revisan el navegador, pueden ver que el footer ya está ubicado justo al lado del área principal para llenar el espacio.  
+Para evitarlo, podemos usar la propiedad `clear` en elemento `<footer>`.  
+Vamos a agregar `class="blog-footer"` al elemento footer con el nombre de corporación.  
+Luego, vamos a agregar el siguiente código de CSS.  
 ```css
 footer {
   clear: left;
 }
 ```
-You will see that the footer is down at the bottom like before.  
-Now let's change the width of main area to 80% again.  
+Verán que el footer está en el final de la página como antes.  
+Ahora, vamos a cambiar el ancho del área principal a 80% de nuevo.  
   
-### The Clearfix Method
-Now let's add a border to the sidebar and main-area like below.  
+### El método Clearfix 
+Ahora vamos a agregar el borde al sidebar y al área principal como se muestra abajo.  
 ![with yellow border](img/with_border.png)  
   
-To do this, let's make a `<div class="content-area">` element and put the `<nav class="sidebar">` and `<div class="main-area">` element inside it.  
-Then, let's add the following CSS code.  
+Para hacerlo, vamos a crear un elemento `<div class="content-area">` y poner `<nav class="sidebar">` y `<div class="main-area">` dentro del elemento.  
+Luego, vamos a agreagar el siguiente código.  
 ```css
 .content-area {
   border: 3px solid black;
   border-radius: 5px;
 }
 ```
-If you check the browser, you will notice that we can only see the top of the border.  
-Why does this happen?  
+Si revisan el navegador, solo pueden ver el borde en la parte más alta.  
+Por qué sucede eso?  
   
-This is because the parent element(`content-area`) is _not aware of child elements that are floated_(`sidebar` and `main-area`).  
-You can think of the floated elements as floating **up** from its parent and siblings so that they do not recognize it.  
+Es porque el elemento padre(`content-area`) _no reconoce que los elementos hijos tienen float_(`sidebar` y `el área principal`).  
+Es como los elementos con float **float up** desde su padre y hermanos y por eso no los reconocen.  
   
-There are several methods to fix this.
-One of them is called the _clearfix method_.  
-Let's first add a class `clearfix` to our `content-area` div element.  
-Then, let's add the following CSS code.  
+Hay varios métodos para arreglarlo.
+Uno de ellos es _el método de clearfix_.  
+Vamos a agregar la clase `clearfix` al div elemento `content-area`.  
+Luego, vamos a agregare el siguiente código de CSS.  
 ```css
 .clearfix:before,
 .clearfix:after {
@@ -158,7 +158,7 @@ Then, let's add the following CSS code.
   zoom: 1;
 }
 ```
-This is not to memorize, but to copy and paste every time you have this problem when using `float`.  
-Now you will see that the border appears properly.  
+No es necesario memorizarlo, sino pueden copiar y pegarlo cada vez cuando tienen este problema en usar `float`.  
+Ahora pueden ver que todo el borde parece bien.  
   
-We can reuse this `clearfix` class anywhere on our page where we have a parent or a container element with floated children, and we need that element to be able to recognize its child elements.  
+Podemos reutilizar la clase `clearfix` cuando es necesario que un elemento reconocen sus elementos hijos en una página con float.  
