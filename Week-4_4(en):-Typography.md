@@ -49,7 +49,7 @@ Let's try making all of our movie names in `movies.html` to uppercase.
 ## `text-align`
 So far, text has always appeared on the left side of the element.  
 To align text, we can use the `text-align` property.  
-The `text-align property` can be set to one of the following three values:  
+The `text-align` property can be set to one of the following three values:  
 * `left` - aligns text to the left hand side of the browser  
 * `center` - centers text  
 * `right` - aligns text to the right hand side of the browser  
