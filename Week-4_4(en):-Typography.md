@@ -12,7 +12,7 @@ Keep the following points in mind when working with `font-family`:
   
 Try changing the typeface of the whole page by adding `font-family: Arial;` to the `.container` declaration block.  
   
-## 'font-weight`
+## `font-weight`
 In CSS, we can style bold text with the `font-weight` property.  
 If we want to bold text in a web page, we can set the `font-weight` to `bold`.  
 If we want to ensure that text is not bold, we can set the `font-weight` to `normal`.  
