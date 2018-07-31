@@ -47,7 +47,7 @@ Let's try adding the following CSS code to our `sidebar` declaration block.
 ```
 The sidebar will move relative to its closest _positioned_ parent element.  
 Let's add `position: relative;` to our `.content-area` declaration block, so that the sidebar will move relative to its direct parent. (Recall that adding `position: relative;` without any offset specifications does not change anything that we view.)  
-You will notice that the rest of the elements ignore the sidebar, so the `main-area` is floated to the left area of the `content-area`.  
+You will notice that the rest of the elements ignore the sidebar, so the `main-area` is floated to the left side of the `content-area`.  
   
 ### `position: fixed;`
 We can _fix_ an element to a specific position on the page by setting its position to `fixed`.  
