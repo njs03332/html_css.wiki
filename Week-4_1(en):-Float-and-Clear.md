@@ -133,7 +133,7 @@ Then, let's add the following CSS code.
   border-radius: 5px;
 }
 ```
-If you check the browser, you will notice that we can only see the top of the border, as if we only set the `border-top` property.  
+If you check the browser, you will notice that we can only see the top of the border.  
 Why does this happen?  
   
 This is because the parent element(`content-area`) is _not aware of child elements that are floated_(`sidebar` and `main-area`).  
