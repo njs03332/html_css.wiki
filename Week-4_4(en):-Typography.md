@@ -1,5 +1,5 @@
 # Typography
-> `Typography` is the art of arranging text on a page. Styling text to make page content accessible and interesting can significantly improve user experience.  
+> _Typography_ is the art of arranging text on a page. Styling text to make page content accessible and interesting can significantly improve user experience.  
   
 ## `font-family`
 We have already used the `font-family` property in the beginning of our CSS course.  
@@ -69,14 +69,14 @@ New fonts are often centralized in directories made available for public use. We
 _Google Fonts_ is one such directory of thousands of open-source fonts, available for free use.  
 To retrieve the link for a font in Google Fonts, you have to go to the [Google Fonts page](https://fonts.google.com/).  
 Find a font you would like to use and click on the + icon.  
-![select font](img/select_font.png)  
+<img src="img/select_font.png" alt="select font" width="50%">  
 Then click the tab on the right bottom of the page that says "1 Family Selected".  
-![family selected](img/family_selected.png)  
+<img src="img/family_selected.png" alt="family selected" width="60%">  
 On the "customize" tab, you can customize which specific fonts you want to download.  
-![font customize](img/font_customize.png)  
+<img src="img/font_customize.png" alt="font customize" width="50%">  
 Click on the font types you want to add a link to, and go back to the "embed" tab.  
 As the instructions tell you, copy and paste the code with the `<link>` tag to the `<head>` of `index.html`.  
-![font embed](img/font_embed.png)  
+<img src="img/font_embed.png" alt="font embed" width="50%">  
   
 Now, you can use the font you just found in your CSS code.  
 For example, if you got the `Open Sans` font, you can use it in the `.container` declaration block like below.  
