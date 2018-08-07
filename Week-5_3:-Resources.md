@@ -12,7 +12,7 @@
   
 ## Tools
 * [CanIUse](https://caniuse.com/) - search for cross-browser compatibility of HTML and CSS  
-* [CodePen]() - online HTML, CSS, Javascript editor  
+* [CodePen](https://codepen.io/) - online HTML, CSS, Javascript editor  
 * [Unsplash](https://unsplash.com/) - download free photos  
 * [CheatSheet](http://htmlcheatsheet.com/css/) - HTML, CSS cheatsheet  
 * [CSS Diner](https://flukeout.github.io/) - practice with CSS selectors  
