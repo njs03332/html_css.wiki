@@ -1,0 +1,20 @@
+# Resources
+## Learn & Practice
+* [Metatags.org](https://www.metatags.org/meta_http_equiv_imagetoolbar) - learn about `<meta>` tags  
+* [CSS Diner](https://flukeout.github.io/) - practice with CSS selectors  
+* [HTML Formatting](https://developers.google.com/style/html-formatting) - formatting HTML properly  
+* [DEV](https://dev.to/) - developer community with posts on latest trends and lots of tips  
+
+  
+## Courses
+* [Udemy](https://www.udemy.com/) - very cheap online courses  
+* [Coursera](https://www.coursera.org/) - online courses  
+  
+## Tools
+* [CanIUse](https://caniuse.com/) - search for cross-browser compatibility of HTML and CSS  
+* [CodePen]() - online HTML, CSS, Javascript editor  
+* [Unsplash](https://unsplash.com/) - download free photos  
+* [CheatSheet](http://htmlcheatsheet.com/css/) - HTML, CSS cheatsheet  
+* [CSS Diner](https://flukeout.github.io/) - practice with CSS selectors  
+* [uiGradients](https://uigradients.com/) - gradient site  
+* [purify css](https://github.com/purifycss/purifycss) - get rid of unused CSS code  
