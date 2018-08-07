@@ -190,7 +190,7 @@ form {
   cursor: pointer;
 }
 
-input[type=text] {
+input[type=search] {
   border-top: none;
   border-right: none;
   border-left: none;
