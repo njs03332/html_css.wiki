@@ -1,6 +1,5 @@
 # Spanish
-[Week1_1(es)](pdf/Week1_1(es).pdf)  
-[Week1_2(es)](pdf/Week1_2(es).pdf)  
+[Week1_1(es)](pdf/Week1_1(es).pdf)   
 [Week1_3(es)](pdf/Week1_3(es).pdf)  
 [Week1_4(es)](pdf/Week1_4(es).pdf)  
 [Week2_1(es)](pdf/Week2_1(es).pdf)  
@@ -23,7 +22,6 @@
 
 # English
 [Week1_1(en)](pdf/Week1_1(en).pdf)  
-[Week1_2(en)](pdf/Week1_2(en).pdf)  
 [Week1_3(en)](pdf/Week1_3(en).pdf)  
 [Week1_4(en)](pdf/Week1_4(en).pdf)  
 [Week2_1(en)](pdf/Week2_1(en).pdf)  
