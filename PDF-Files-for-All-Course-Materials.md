@@ -1,3 +1,5 @@
+Course material for Week 1_2 is deleted since we did not go through it during class.  
+  
 # Spanish
 [Week1_1(es)](pdf/Week1_1(es).pdf)   
 [Week1_3(es)](pdf/Week1_3(es).pdf)  
