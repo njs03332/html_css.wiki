@@ -1,4 +1,5 @@
 Course material for Week 1_2 is deleted since we did not go through it during class.  
+**Updated August 8, 2018** (does not contain any updates after this date)  
   
 # Spanish
 [Week1_1(es)](pdf/Week1_1(es).pdf)   
